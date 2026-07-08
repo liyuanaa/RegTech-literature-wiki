@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { Thread } from "@/components/assistant-ui/thread";
 import { ThreadList } from "@/components/assistant-ui/thread-list";
@@ -8,12 +9,21 @@ import { ExportButton } from "@/components/export-button";
 import { siteConfig } from "@/lib/site-config";
 
 export default function Home() {
+  const router = useRouter();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const closeDrawer = () => setDrawerOpen(false);
+
+  // Chat needs a live backend. On a static (GitHub Pages) build chat is disabled,
+  // so `/` has no working surface — send visitors to Browse instead. `router`
+  // prepends basePath automatically, so this works under /<repo>/ too.
+  useEffect(() => {
+    if (!siteConfig.chatEnabled) router.replace("/wiki");
+  }, [router]);
 
   // Lock background scroll while the mobile drawer is open so the page behind
   // it cannot rubber-band/drift. Scoped to drawer-open only (the app shell never
   // sets a global body overflow, which would clip the document-scrolled /search).
+  // NOTE: declared BEFORE any early return so hook order stays stable (Rules of Hooks).
   useEffect(() => {
     if (!drawerOpen) return;
     const prev = document.body.style.overflow;
@@ -22,6 +32,9 @@ export default function Home() {
       document.body.style.overflow = prev;
     };
   }, [drawerOpen]);
+
+  // Chat disabled: render nothing while the redirect above runs.
+  if (!siteConfig.chatEnabled) return null;
 
   return (
     <div className="flex h-full w-full overflow-hidden bg-[#fdfcfc] dark:bg-[#131314]">

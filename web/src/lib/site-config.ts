@@ -13,4 +13,9 @@ export const siteConfig = {
     process.env.NEXT_PUBLIC_SITE_GREETING ?? "How can I help you today?",
   composerPlaceholder:
     process.env.NEXT_PUBLIC_SITE_PLACEHOLDER ?? "Ask the literature wiki…",
+  // Chat needs a live backend (the agentic-search API). A static GitHub Pages
+  // build has no backend, so the deploy workflow sets NEXT_PUBLIC_ENABLE_CHAT=false
+  // to hide the Chat surface (nav link + home redirect). Defaults to enabled, so
+  // local dev / Vercel / any backed deployment keep Chat unchanged.
+  chatEnabled: process.env.NEXT_PUBLIC_ENABLE_CHAT !== "false",
 };

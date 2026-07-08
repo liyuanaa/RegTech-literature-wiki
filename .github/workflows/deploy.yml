@@ -1,0 +1,95 @@
+name: Deploy Wiki to GitHub Pages
+
+# Builds the Next.js wiki as a fully static site and publishes it to GitHub Pages.
+# Search + Browse only (no Chat) — a static host has no backend to run the agentic
+# API. Triggers on every push to main, and can be run manually from the Actions tab.
+
+on:
+  push:
+    branches: [main]
+    # Only rebuild when something that affects the site changes.
+    paths:
+      - "web/**"
+      - "wiki/**"
+      - "scripts/export_wiki.py"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+# Permissions the deploy-pages action needs.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; don't cancel an in-progress publish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: pnpm
+          cache-dependency-path: web/pnpm-lock.yaml
+
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Build search index
+        # Regenerates web/public/wiki-index.json from wiki/ so Search is always fresh.
+        run: python scripts/export_wiki.py
+
+      - name: Install web dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: web
+
+      - name: Build static site
+        working-directory: web
+        env:
+          STATIC_EXPORT: "true"
+          # configure-pages resolves the correct base path for this repo:
+          # "/<repo>" for a project site, "" for a <user>.github.io user site.
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          # No backend on GitHub Pages → hide Chat, redirect "/" to Browse.
+          NEXT_PUBLIC_ENABLE_CHAT: "false"
+          # Point the wiki-fs reader at the repo's wiki/ (web/ cwd → ../wiki).
+          WIKI_DIR: ../wiki
+          # Branding (edit these to taste).
+          NEXT_PUBLIC_SITE_TITLE: RegTech Literature Wiki
+          NEXT_PUBLIC_SITE_DESCRIPTION: A Wikipedia-style synthesis of the RegTech research literature.
+        run: pnpm build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
