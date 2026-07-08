@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "ahc-does-information-bundling-enhance-or-impede-managerial-learning-from-capital-markets",
+  "source_pdf": "raw_pdfs\\Ahc\u0131 \u7b49 - Does Information Bundling Enhance or Impede Managerial Learning from Capital Markets.pdf",
+  "source_pdf_name": "Ahc\u0131 \u7b49 - Does Information Bundling Enhance or Impede Managerial Learning from Capital Markets.pdf",
+  "markdown_file": "raw_markdown\\papers\\ahc-does-information-bundling-enhance-or-impede-managerial-learning-from-capital-markets.md",
+  "metadata_file": "raw_markdown\\metadata\\ahc-does-information-bundling-enhance-or-impede-managerial-learning-from-capital-markets.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Ahc\u0131 \u7b49 - Does Information Bundling Enhance or Impede Managerial Learning from Capital Markets.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\ahc-does-information-bundling-enhance-or-impede-managerial-learning-from-capital-markets.md"
+  ],
+  "converted_at": "2026-07-07T18:19:51+08:00",
+  "source_sha256": "197ae8782e3d95e1f38fc5b32224f43fc9c73592bed52278052df0bee8a1a13a",
+  "source_size_bytes": 1970417,
+  "markdown_size_bytes": 190924,
+  "line_count": 2477,
+  "heading_count": 5,
+  "word_count": 17552,
+  "title_guess": "Does Information Bundling Enhance or Impede Managerial Learning from Capital Markets",
+  "authors_guess": "Ahc\u0131 \u7b49",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

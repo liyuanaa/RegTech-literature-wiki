@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "chi-information-dissemination-technologies-and-syndicate-participant-loan-share-evidence-from-edgar",
+  "source_pdf": "raw_pdfs\\Chi \u7b49 - Information Dissemination Technologies and Syndicate Participant Loan Share Evidence from EDGAR.pdf",
+  "source_pdf_name": "Chi \u7b49 - Information Dissemination Technologies and Syndicate Participant Loan Share Evidence from EDGAR.pdf",
+  "markdown_file": "raw_markdown\\papers\\chi-information-dissemination-technologies-and-syndicate-participant-loan-share-evidence-from-edgar.md",
+  "metadata_file": "raw_markdown\\metadata\\chi-information-dissemination-technologies-and-syndicate-participant-loan-share-evidence-from-edgar.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Chi \u7b49 - Information Dissemination Technologies and Syndicate Participant Loan Share Evidence from EDGAR.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\chi-information-dissemination-technologies-and-syndicate-participant-loan-share-evidence-from-edgar.md"
+  ],
+  "converted_at": "2026-07-07T18:20:49+08:00",
+  "source_sha256": "10701f8b9b34d0d7fe441877b7acb0aad1a33d56dc8cc1dc344b1dd9d2108c5e",
+  "source_size_bytes": 880383,
+  "markdown_size_bytes": 135575,
+  "line_count": 1946,
+  "heading_count": 0,
+  "word_count": 16322,
+  "title_guess": "Information Dissemination Technologies and Syndicate Participant Loan Share Evidence from EDGAR",
+  "authors_guess": "Chi \u7b49",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

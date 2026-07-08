@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "trinh-2025-the-effect-of-modern-information-technology-on-corporate-payout-policy-evidence-from-edgar-implemen",
+  "source_pdf": "raw_pdfs\\Trinh - 2025 - The effect of modern information technology on corporate payout policy. Evidence from EDGAR implemen.pdf",
+  "source_pdf_name": "Trinh - 2025 - The effect of modern information technology on corporate payout policy. Evidence from EDGAR implemen.pdf",
+  "markdown_file": "raw_markdown\\papers\\trinh-2025-the-effect-of-modern-information-technology-on-corporate-payout-policy-evidence-from-edgar-implemen.md",
+  "metadata_file": "raw_markdown\\metadata\\trinh-2025-the-effect-of-modern-information-technology-on-corporate-payout-policy-evidence-from-edgar-implemen.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Trinh - 2025 - The effect of modern information technology on corporate payout policy. Evidence from EDGAR implemen.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\trinh-2025-the-effect-of-modern-information-technology-on-corporate-payout-policy-evidence-from-edgar-implemen.md"
+  ],
+  "converted_at": "2026-07-07T18:23:15+08:00",
+  "source_sha256": "94ef21aa0cce2cae467505b373227c7686e493cbff0e57c21b8d9bf0a340fa49",
+  "source_size_bytes": 163098,
+  "markdown_size_bytes": 55237,
+  "line_count": 819,
+  "heading_count": 0,
+  "word_count": 3126,
+  "title_guess": "The effect of modern information technology on corporate payout policy. Evidence from EDGAR implemen",
+  "authors_guess": "Trinh",
+  "year_guess": "2025",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

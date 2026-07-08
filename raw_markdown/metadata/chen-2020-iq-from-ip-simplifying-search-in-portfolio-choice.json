@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "chen-2020-iq-from-ip-simplifying-search-in-portfolio-choice",
+  "source_pdf": "raw_pdfs\\Chen \u7b49 - 2020 - IQ from IP Simplifying search in portfolio choice.pdf",
+  "source_pdf_name": "Chen \u7b49 - 2020 - IQ from IP Simplifying search in portfolio choice.pdf",
+  "markdown_file": "raw_markdown\\papers\\chen-2020-iq-from-ip-simplifying-search-in-portfolio-choice.md",
+  "metadata_file": "raw_markdown\\metadata\\chen-2020-iq-from-ip-simplifying-search-in-portfolio-choice.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Chen \u7b49 - 2020 - IQ from IP Simplifying search in portfolio choice.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\chen-2020-iq-from-ip-simplifying-search-in-portfolio-choice.md"
+  ],
+  "converted_at": "2026-07-07T18:20:43+08:00",
+  "source_sha256": "7f1f9383c9a4ba75fd97e64fef0fb095f1d4d38c3007ddd34f4be0ed39261626",
+  "source_size_bytes": 1067835,
+  "markdown_size_bytes": 112306,
+  "line_count": 1222,
+  "heading_count": 0,
+  "word_count": 16956,
+  "title_guess": "IQ from IP Simplifying search in portfolio choice",
+  "authors_guess": "Chen \u7b49",
+  "year_guess": "2020",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "mcclure-2025-information-acquisition-costs-and-price-informativeness-global-evidence",
+  "source_pdf": "raw_pdfs\\McClure \u7b49 - 2025 - Information acquisition costs and price informativeness global evidence.pdf",
+  "source_pdf_name": "McClure \u7b49 - 2025 - Information acquisition costs and price informativeness global evidence.pdf",
+  "markdown_file": "raw_markdown\\papers\\mcclure-2025-information-acquisition-costs-and-price-informativeness-global-evidence.md\\papers\\mcclure-2025-information-acquisition-costs-and-price-informativeness-global-evidence.md",
+  "metadata_file": "raw_markdown\\papers\\mcclure-2025-information-acquisition-costs-and-price-informativeness-global-evidence.md\\metadata\\mcclure-2025-information-acquisition-costs-and-price-informativeness-global-evidence.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "raw_pdfs\\McClure \u7b49 - 2025 - Information acquisition costs and price informativeness global evidence.pdf",
+    "-o",
+    "raw_markdown\\papers\\mcclure-2025-information-acquisition-costs-and-price-informativeness-global-evidence.md\\papers\\mcclure-2025-information-acquisition-costs-and-price-informativeness-global-evidence.md"
+  ],
+  "converted_at": "2026-07-08T00:47:28+08:00",
+  "source_sha256": "01a81cc7a8a0a6737f0f748d6dd0ebfd390a86f9bb78d1d199977054ab905068",
+  "source_size_bytes": 589036,
+  "markdown_size_bytes": 128195,
+  "line_count": 1965,
+  "heading_count": 0,
+  "word_count": 5904,
+  "title_guess": "Information acquisition costs and price informativeness global evidence",
+  "authors_guess": "McClure \u7b49",
+  "year_guess": "2025",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

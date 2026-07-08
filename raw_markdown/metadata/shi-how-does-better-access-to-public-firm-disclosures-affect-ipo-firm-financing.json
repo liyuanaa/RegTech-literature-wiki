@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "shi-how-does-better-access-to-public-firm-disclosures-affect-ipo-firm-financing",
+  "source_pdf": "raw_pdfs\\Shi - HOW DOES BETTER ACCESS TO PUBLIC FIRM DISCLOSURES AFFECT IPO FIRM FINANCING.pdf",
+  "source_pdf_name": "Shi - HOW DOES BETTER ACCESS TO PUBLIC FIRM DISCLOSURES AFFECT IPO FIRM FINANCING.pdf",
+  "markdown_file": "raw_markdown\\papers\\shi-how-does-better-access-to-public-firm-disclosures-affect-ipo-firm-financing.md\\papers\\shi-how-does-better-access-to-public-firm-disclosures-affect-ipo-firm-financing.md",
+  "metadata_file": "raw_markdown\\papers\\shi-how-does-better-access-to-public-firm-disclosures-affect-ipo-firm-financing.md\\metadata\\shi-how-does-better-access-to-public-firm-disclosures-affect-ipo-firm-financing.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "raw_pdfs\\Shi - HOW DOES BETTER ACCESS TO PUBLIC FIRM DISCLOSURES AFFECT IPO FIRM FINANCING.pdf",
+    "-o",
+    "raw_markdown\\papers\\shi-how-does-better-access-to-public-firm-disclosures-affect-ipo-firm-financing.md\\papers\\shi-how-does-better-access-to-public-firm-disclosures-affect-ipo-firm-financing.md"
+  ],
+  "converted_at": "2026-07-08T00:47:48+08:00",
+  "source_sha256": "bd4d84eba35fd9b018d43239a964e0a93c85ebf024a5be4fa1802da984376a99",
+  "source_size_bytes": 340297,
+  "markdown_size_bytes": 22849,
+  "line_count": 295,
+  "heading_count": 0,
+  "word_count": 2296,
+  "title_guess": "HOW DOES BETTER ACCESS TO PUBLIC FIRM DISCLOSURES AFFECT IPO FIRM FINANCING",
+  "authors_guess": "Shi",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "xia-2025-regtech-and-regulators-error-detection-activities-evidence-from-china",
+  "source_pdf": "raw_pdfs\\Xia \u7b49 - 2025 - RegTech and regulators\u2019 error detection activities Evidence from China.pdf",
+  "source_pdf_name": "Xia \u7b49 - 2025 - RegTech and regulators\u2019 error detection activities Evidence from China.pdf",
+  "markdown_file": "raw_markdown\\papers\\xia-2025-regtech-and-regulators-error-detection-activities-evidence-from-china.md",
+  "metadata_file": "raw_markdown\\metadata\\xia-2025-regtech-and-regulators-error-detection-activities-evidence-from-china.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Xia \u7b49 - 2025 - RegTech and regulators\u2019 error detection activities Evidence from China.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\xia-2025-regtech-and-regulators-error-detection-activities-evidence-from-china.md"
+  ],
+  "converted_at": "2026-07-07T18:23:18+08:00",
+  "source_sha256": "d03b23ed43c55f51a5d55a54b4b212a1152427360be5fc72f9e0b87429756575",
+  "source_size_bytes": 795731,
+  "markdown_size_bytes": 52189,
+  "line_count": 604,
+  "heading_count": 0,
+  "word_count": 5751,
+  "title_guess": "RegTech and regulators\u2019 error detection activities Evidence from China",
+  "authors_guess": "Xia \u7b49",
+  "year_guess": "2025",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

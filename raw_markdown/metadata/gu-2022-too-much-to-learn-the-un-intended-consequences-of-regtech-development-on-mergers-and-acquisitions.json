@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions",
+  "source_pdf": "raw_pdfs\\Gu \u7b49 - 2022 - Too much to learn The (un)intended consequences of RegTech development on mergers and acquisitions.pdf",
+  "source_pdf_name": "Gu \u7b49 - 2022 - Too much to learn The (un)intended consequences of RegTech development on mergers and acquisitions.pdf",
+  "markdown_file": "raw_markdown\\papers\\gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions.md",
+  "metadata_file": "raw_markdown\\metadata\\gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Gu \u7b49 - 2022 - Too much to learn The (un)intended consequences of RegTech development on mergers and acquisitions.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions.md"
+  ],
+  "converted_at": "2026-07-07T18:21:33+08:00",
+  "source_sha256": "e1fe5cb69add03c4e33371d487fa593576ee2e2c024297e339603c34e037b320",
+  "source_size_bytes": 756047,
+  "markdown_size_bytes": 109648,
+  "line_count": 1189,
+  "heading_count": 0,
+  "word_count": 14052,
+  "title_guess": "Too much to learn The (un)intended consequences of RegTech development on mergers and acquisitions",
+  "authors_guess": "Gu \u7b49",
+  "year_guess": "2022",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

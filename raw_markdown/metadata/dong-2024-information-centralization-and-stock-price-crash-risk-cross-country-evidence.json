@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence",
+  "source_pdf": "raw_pdfs\\Dong \u7b49 - 2024 - Information centralization and stock price crash risk Cross-country evidence.pdf",
+  "source_pdf_name": "Dong \u7b49 - 2024 - Information centralization and stock price crash risk Cross-country evidence.pdf",
+  "markdown_file": "raw_markdown\\papers\\dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence.md",
+  "metadata_file": "raw_markdown\\metadata\\dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Dong \u7b49 - 2024 - Information centralization and stock price crash risk Cross-country evidence.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence.md"
+  ],
+  "converted_at": "2026-07-07T18:21:06+08:00",
+  "source_sha256": "dbe35ba689f53282bbdcec25e67887e15aa1cf9d651b83f2730dd1bc667ff547",
+  "source_size_bytes": 733584,
+  "markdown_size_bytes": 143167,
+  "line_count": 1431,
+  "heading_count": 0,
+  "word_count": 7079,
+  "title_guess": "Information centralization and stock price crash risk Cross-country evidence",
+  "authors_guess": "Dong \u7b49",
+  "year_guess": "2024",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

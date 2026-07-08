@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "aobdia-edgar-implementation-unionization-and-strategic-disclosure",
+  "source_pdf": "raw_pdfs\\Aobdia \u7b49 - EDGAR Implementation, Unionization, and Strategic Disclosure.pdf",
+  "source_pdf_name": "Aobdia \u7b49 - EDGAR Implementation, Unionization, and Strategic Disclosure.pdf",
+  "markdown_file": "raw_markdown\\papers\\aobdia-edgar-implementation-unionization-and-strategic-disclosure.md",
+  "metadata_file": "raw_markdown\\metadata\\aobdia-edgar-implementation-unionization-and-strategic-disclosure.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Aobdia \u7b49 - EDGAR Implementation, Unionization, and Strategic Disclosure.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\aobdia-edgar-implementation-unionization-and-strategic-disclosure.md"
+  ],
+  "converted_at": "2026-07-07T18:20:02+08:00",
+  "source_sha256": "a97288e32f2572ab63097297b20941bfc8f04b50a73d133236076dfd43e3c8b3",
+  "source_size_bytes": 811224,
+  "markdown_size_bytes": 164565,
+  "line_count": 2063,
+  "heading_count": 1,
+  "word_count": 20910,
+  "title_guess": "EDGAR Implementation, Unionization, and Strategic Disclosure",
+  "authors_guess": "Aobdia \u7b49",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

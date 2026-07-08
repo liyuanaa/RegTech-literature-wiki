@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation",
+  "source_pdf": "raw_pdfs\\Goldstein \u7b49 - 2023 - The Real Effects of Modern Information Technologies Evidence from the EDGAR Implementation.pdf",
+  "source_pdf_name": "Goldstein \u7b49 - 2023 - The Real Effects of Modern Information Technologies Evidence from the EDGAR Implementation.pdf",
+  "markdown_file": "raw_markdown\\papers\\goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation.md",
+  "metadata_file": "raw_markdown\\metadata\\goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Goldstein \u7b49 - 2023 - The Real Effects of Modern Information Technologies Evidence from the EDGAR Implementation.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation.md"
+  ],
+  "converted_at": "2026-07-07T18:21:16+08:00",
+  "source_sha256": "2f7a148307aa9eb114489c956a82352d823929711f46d98274653bf67ec62adb",
+  "source_size_bytes": 392188,
+  "markdown_size_bytes": 112197,
+  "line_count": 2723,
+  "heading_count": 0,
+  "word_count": 7770,
+  "title_guess": "The Real Effects of Modern Information Technologies Evidence from the EDGAR Implementation",
+  "authors_guess": "Goldstein \u7b49",
+  "year_guess": "2023",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

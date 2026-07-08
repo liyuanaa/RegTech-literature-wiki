@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "lai-regtech-adoption-and-the-cost-of-capital",
+  "source_pdf": "raw_pdfs\\Lai \u7b49 - RegTech Adoption and the Cost of Capital.pdf",
+  "source_pdf_name": "Lai \u7b49 - RegTech Adoption and the Cost of Capital.pdf",
+  "markdown_file": "raw_markdown\\papers\\lai-regtech-adoption-and-the-cost-of-capital.md",
+  "metadata_file": "raw_markdown\\metadata\\lai-regtech-adoption-and-the-cost-of-capital.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Lai \u7b49 - RegTech Adoption and the Cost of Capital.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\lai-regtech-adoption-and-the-cost-of-capital.md"
+  ],
+  "converted_at": "2026-07-07T18:21:58+08:00",
+  "source_sha256": "83fa76acfcc085650815ed2e3a2a7ab4d2ce3d5092217c8f0f02e008bbe71241",
+  "source_size_bytes": 1737863,
+  "markdown_size_bytes": 166191,
+  "line_count": 1960,
+  "heading_count": 0,
+  "word_count": 19179,
+  "title_guess": "RegTech Adoption and the Cost of Capital",
+  "authors_guess": "Lai \u7b49",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

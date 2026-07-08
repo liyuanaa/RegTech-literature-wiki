@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "guo-2023-does-edgar-implementation-affect-disclosure",
+  "source_pdf": "raw_pdfs\\Guo \u7b49 - 2023 - Does EDGAR implementation affect disclosure.pdf",
+  "source_pdf_name": "Guo \u7b49 - 2023 - Does EDGAR implementation affect disclosure.pdf",
+  "markdown_file": "raw_markdown\\papers\\guo-2023-does-edgar-implementation-affect-disclosure.md",
+  "metadata_file": "raw_markdown\\metadata\\guo-2023-does-edgar-implementation-affect-disclosure.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Guo \u7b49 - 2023 - Does EDGAR implementation affect disclosure.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\guo-2023-does-edgar-implementation-affect-disclosure.md"
+  ],
+  "converted_at": "2026-07-07T18:21:43+08:00",
+  "source_sha256": "b0cecb8541d1e35022820d1b664daca504da088b8a624860c5095ce4dea3a279",
+  "source_size_bytes": 1325385,
+  "markdown_size_bytes": 155166,
+  "line_count": 2366,
+  "heading_count": 0,
+  "word_count": 18264,
+  "title_guess": "Does EDGAR implementation affect disclosure",
+  "authors_guess": "Guo \u7b49",
+  "year_guess": "2023",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

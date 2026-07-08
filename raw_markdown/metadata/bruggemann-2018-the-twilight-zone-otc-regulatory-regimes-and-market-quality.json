@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "bruggemann-2018-the-twilight-zone-otc-regulatory-regimes-and-market-quality",
+  "source_pdf": "raw_pdfs\\Br\u00fcggemann \u7b49 - 2018 - The Twilight Zone OTC Regulatory Regimes and Market Quality.pdf",
+  "source_pdf_name": "Br\u00fcggemann \u7b49 - 2018 - The Twilight Zone OTC Regulatory Regimes and Market Quality.pdf",
+  "markdown_file": "raw_markdown\\papers\\bruggemann-2018-the-twilight-zone-otc-regulatory-regimes-and-market-quality.md",
+  "metadata_file": "raw_markdown\\metadata\\bruggemann-2018-the-twilight-zone-otc-regulatory-regimes-and-market-quality.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Br\u00fcggemann \u7b49 - 2018 - The Twilight Zone OTC Regulatory Regimes and Market Quality.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\bruggemann-2018-the-twilight-zone-otc-regulatory-regimes-and-market-quality.md"
+  ],
+  "converted_at": "2026-07-07T18:20:12+08:00",
+  "source_sha256": "5b4c28e1d1abd549b2be79b5310119a37b19cc92208f0f50c752a9d86e66922a",
+  "source_size_bytes": 536059,
+  "markdown_size_bytes": 160742,
+  "line_count": 2598,
+  "heading_count": 2,
+  "word_count": 8440,
+  "title_guess": "The Twilight Zone OTC Regulatory Regimes and Market Quality",
+  "authors_guess": "Br\u00fcggemann \u7b49",
+  "year_guess": "2018",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

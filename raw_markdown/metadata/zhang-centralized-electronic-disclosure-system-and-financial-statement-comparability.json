@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "zhang-centralized-electronic-disclosure-system-and-financial-statement-comparability",
+  "source_pdf": "raw_pdfs\\Zhang - CENTRALIZED ELECTRONIC DISCLOSURE SYSTEM AND FINANCIAL STATEMENT COMPARABILITY.pdf",
+  "source_pdf_name": "Zhang - CENTRALIZED ELECTRONIC DISCLOSURE SYSTEM AND FINANCIAL STATEMENT COMPARABILITY.pdf",
+  "markdown_file": "raw_markdown\\papers\\zhang-centralized-electronic-disclosure-system-and-financial-statement-comparability.md\\papers\\zhang-centralized-electronic-disclosure-system-and-financial-statement-comparability.md",
+  "metadata_file": "raw_markdown\\papers\\zhang-centralized-electronic-disclosure-system-and-financial-statement-comparability.md\\metadata\\zhang-centralized-electronic-disclosure-system-and-financial-statement-comparability.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "raw_pdfs\\Zhang - CENTRALIZED ELECTRONIC DISCLOSURE SYSTEM AND FINANCIAL STATEMENT COMPARABILITY.pdf",
+    "-o",
+    "raw_markdown\\papers\\zhang-centralized-electronic-disclosure-system-and-financial-statement-comparability.md\\papers\\zhang-centralized-electronic-disclosure-system-and-financial-statement-comparability.md"
+  ],
+  "converted_at": "2026-07-08T00:47:51+08:00",
+  "source_sha256": "262f6836ecfb704fdbdd6a71f27c508e170e473410e46ac451f5c5736eb69bfb",
+  "source_size_bytes": 1989749,
+  "markdown_size_bytes": 17311,
+  "line_count": 448,
+  "heading_count": 0,
+  "word_count": 1722,
+  "title_guess": "CENTRALIZED ELECTRONIC DISCLOSURE SYSTEM AND FINANCIAL STATEMENT COMPARABILITY",
+  "authors_guess": "Zhang",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

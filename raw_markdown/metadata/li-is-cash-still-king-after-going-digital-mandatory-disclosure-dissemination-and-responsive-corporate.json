@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate",
+  "source_pdf": "raw_pdfs\\Li - Is Cash Still King after Going Digital Mandatory Disclosure Dissemination and Responsive Corporate.pdf",
+  "source_pdf_name": "Li - Is Cash Still King after Going Digital Mandatory Disclosure Dissemination and Responsive Corporate.pdf",
+  "markdown_file": "raw_markdown\\papers\\li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate.md",
+  "metadata_file": "raw_markdown\\metadata\\li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Li - Is Cash Still King after Going Digital Mandatory Disclosure Dissemination and Responsive Corporate.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate.md"
+  ],
+  "converted_at": "2026-07-07T18:22:03+08:00",
+  "source_sha256": "980390cb78984378b23ab744539e410c050337fd57bad69df40e2416f38c5b3d",
+  "source_size_bytes": 542594,
+  "markdown_size_bytes": 106438,
+  "line_count": 1575,
+  "heading_count": 0,
+  "word_count": 13818,
+  "title_guess": "Is Cash Still King after Going Digital Mandatory Disclosure Dissemination and Responsive Corporate",
+  "authors_guess": "Li",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

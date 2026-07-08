@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "onuk-2026-does-informing-investors-tip-off-competitors-evidence-from-the-span-style-font-variantsmall-caps",
+  "source_pdf": "raw_pdfs\\Onuk \u7b49 - 2026 - Does informing investors tip off competitors Evidence from the span style=font-variantsmall-caps.pdf",
+  "source_pdf_name": "Onuk \u7b49 - 2026 - Does informing investors tip off competitors Evidence from the span style=font-variantsmall-caps.pdf",
+  "markdown_file": "raw_markdown\\papers\\onuk-2026-does-informing-investors-tip-off-competitors-evidence-from-the-span-style-font-variantsmall-caps.md",
+  "metadata_file": "raw_markdown\\metadata\\onuk-2026-does-informing-investors-tip-off-competitors-evidence-from-the-span-style-font-variantsmall-caps.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Onuk \u7b49 - 2026 - Does informing investors tip off competitors Evidence from the span style=font-variantsmall-caps.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\onuk-2026-does-informing-investors-tip-off-competitors-evidence-from-the-span-style-font-variantsmall-caps.md"
+  ],
+  "converted_at": "2026-07-07T18:22:34+08:00",
+  "source_sha256": "f2008ad6f5622d449a57976a9693fb05afb4d643771568539c23d6e035f2b8ac",
+  "source_size_bytes": 313172,
+  "markdown_size_bytes": 141157,
+  "line_count": 1814,
+  "heading_count": 0,
+  "word_count": 13172,
+  "title_guess": "Does informing investors tip off competitors Evidence from the span style=font-variantsmall-caps",
+  "authors_guess": "Onuk \u7b49",
+  "year_guess": "2026",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "muganyi-2022-fintech-regtech-and-financial-development-evidence-from-china",
+  "source_pdf": "raw_pdfs\\Muganyi \u7b49 - 2022 - Fintech, regtech, and financial development evidence from China.pdf",
+  "source_pdf_name": "Muganyi \u7b49 - 2022 - Fintech, regtech, and financial development evidence from China.pdf",
+  "markdown_file": "raw_markdown\\papers\\muganyi-2022-fintech-regtech-and-financial-development-evidence-from-china.md",
+  "metadata_file": "raw_markdown\\metadata\\muganyi-2022-fintech-regtech-and-financial-development-evidence-from-china.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Muganyi \u7b49 - 2022 - Fintech, regtech, and financial development evidence from China.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\muganyi-2022-fintech-regtech-and-financial-development-evidence-from-china.md"
+  ],
+  "converted_at": "2026-07-07T18:22:25+08:00",
+  "source_sha256": "26cb02ed6202900744a28647b47c0113053a21b3909b3aafd61351137be77d76",
+  "source_size_bytes": 1730240,
+  "markdown_size_bytes": 68784,
+  "line_count": 958,
+  "heading_count": 0,
+  "word_count": 8431,
+  "title_guess": "Fintech, regtech, and financial development evidence from China",
+  "authors_guess": "Muganyi \u7b49",
+  "year_guess": "2022",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

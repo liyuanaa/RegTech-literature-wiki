@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation",
+  "source_pdf": "raw_pdfs\\Dambra \u7b49 - 2024 - Unintended Real Effects of EDGAR Evidence from Corporate Innovation.pdf",
+  "source_pdf_name": "Dambra \u7b49 - 2024 - Unintended Real Effects of EDGAR Evidence from Corporate Innovation.pdf",
+  "markdown_file": "raw_markdown\\papers\\dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation.md",
+  "metadata_file": "raw_markdown\\metadata\\dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Dambra \u7b49 - 2024 - Unintended Real Effects of EDGAR Evidence from Corporate Innovation.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation.md"
+  ],
+  "converted_at": "2026-07-07T18:20:59+08:00",
+  "source_sha256": "64b44db29b5eeaf321c944b5e2f40a8a8c3d44f8dfd42c9a3e0aaf0177f759bf",
+  "source_size_bytes": 947145,
+  "markdown_size_bytes": 125534,
+  "line_count": 1579,
+  "heading_count": 3,
+  "word_count": 17263,
+  "title_guess": "Unintended Real Effects of EDGAR Evidence from Corporate Innovation",
+  "authors_guess": "Dambra \u7b49",
+  "year_guess": "2024",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

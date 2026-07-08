@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "xia-2026-does-regulation-technology-facilitate-regulatory-oversight",
+  "source_pdf": "raw_pdfs\\Xia \u7b49 - 2026 - Does regulation technology facilitate regulatory oversight.pdf",
+  "source_pdf_name": "Xia \u7b49 - 2026 - Does regulation technology facilitate regulatory oversight.pdf",
+  "markdown_file": "raw_markdown\\papers\\xia-2026-does-regulation-technology-facilitate-regulatory-oversight.md",
+  "metadata_file": "raw_markdown\\metadata\\xia-2026-does-regulation-technology-facilitate-regulatory-oversight.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Xia \u7b49 - 2026 - Does regulation technology facilitate regulatory oversight.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\xia-2026-does-regulation-technology-facilitate-regulatory-oversight.md"
+  ],
+  "converted_at": "2026-07-07T18:23:24+08:00",
+  "source_sha256": "9c5ab83b721752c318c0515d28cb39e984e4ab76dd1966be8ba34a33f3b3296d",
+  "source_size_bytes": 1246583,
+  "markdown_size_bytes": 122995,
+  "line_count": 1415,
+  "heading_count": 0,
+  "word_count": 15264,
+  "title_guess": "Does regulation technology facilitate regulatory oversight",
+  "authors_guess": "Xia \u7b49",
+  "year_guess": "2026",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

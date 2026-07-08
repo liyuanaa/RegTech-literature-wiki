@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "huang-2022-no-news-is-bad-news-strategic-disclosure-on-online-interactive-platforms",
+  "source_pdf": "raw_pdfs\\Huang \u7b49 - 2022 - No News is Bad News Strategic Disclosure on Online Interactive Platforms.pdf",
+  "source_pdf_name": "Huang \u7b49 - 2022 - No News is Bad News Strategic Disclosure on Online Interactive Platforms.pdf",
+  "markdown_file": "raw_markdown\\papers\\huang-2022-no-news-is-bad-news-strategic-disclosure-on-online-interactive-platforms.md",
+  "metadata_file": "raw_markdown\\metadata\\huang-2022-no-news-is-bad-news-strategic-disclosure-on-online-interactive-platforms.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Huang \u7b49 - 2022 - No News is Bad News Strategic Disclosure on Online Interactive Platforms.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\huang-2022-no-news-is-bad-news-strategic-disclosure-on-online-interactive-platforms.md"
+  ],
+  "converted_at": "2026-07-07T18:21:48+08:00",
+  "source_sha256": "d2e06f1803af6dc78840b94219b9dd945a588c0fbf226e2a63efadd8bc3755ad",
+  "source_size_bytes": 1855682,
+  "markdown_size_bytes": 137943,
+  "line_count": 2025,
+  "heading_count": 1,
+  "word_count": 10406,
+  "title_guess": "No News is Bad News Strategic Disclosure on Online Interactive Platforms",
+  "authors_guess": "Huang \u7b49",
+  "year_guess": "2022",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

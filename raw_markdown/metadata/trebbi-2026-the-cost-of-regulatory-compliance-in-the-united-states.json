@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "trebbi-2026-the-cost-of-regulatory-compliance-in-the-united-states",
+  "source_pdf": "raw_pdfs\\Trebbi \u7b49 - 2026 - The Cost of Regulatory Compliance in the United States.pdf",
+  "source_pdf_name": "Trebbi \u7b49 - 2026 - The Cost of Regulatory Compliance in the United States.pdf",
+  "markdown_file": "raw_markdown\\papers\\trebbi-2026-the-cost-of-regulatory-compliance-in-the-united-states.md",
+  "metadata_file": "raw_markdown\\metadata\\trebbi-2026-the-cost-of-regulatory-compliance-in-the-united-states.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Trebbi \u7b49 - 2026 - The Cost of Regulatory Compliance in the United States.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\trebbi-2026-the-cost-of-regulatory-compliance-in-the-united-states.md"
+  ],
+  "converted_at": "2026-07-07T18:23:13+08:00",
+  "source_sha256": "1c3c54c5a6d83b774a192af19c40123aa158f221f443bb50b3b093066358fb9d",
+  "source_size_bytes": 10996641,
+  "markdown_size_bytes": 179670,
+  "line_count": 3333,
+  "heading_count": 0,
+  "word_count": 12306,
+  "title_guess": "The Cost of Regulatory Compliance in the United States",
+  "authors_guess": "Trebbi \u7b49",
+  "year_guess": "2026",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

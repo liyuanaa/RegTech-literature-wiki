@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "bethel-2007-recent-changes-in-disclosure-regulation-description-and-evidence",
+  "source_pdf": "raw_pdfs\\Bethel - 2007 - Recent changes in disclosure regulation Description and evidence.pdf",
+  "source_pdf_name": "Bethel - 2007 - Recent changes in disclosure regulation Description and evidence.pdf",
+  "markdown_file": "raw_markdown\\papers\\bethel-2007-recent-changes-in-disclosure-regulation-description-and-evidence.md",
+  "metadata_file": "raw_markdown\\metadata\\bethel-2007-recent-changes-in-disclosure-regulation-description-and-evidence.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Bethel - 2007 - Recent changes in disclosure regulation Description and evidence.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\bethel-2007-recent-changes-in-disclosure-regulation-description-and-evidence.md"
+  ],
+  "converted_at": "2026-07-07T18:20:05+08:00",
+  "source_sha256": "b16d64a82e746caa2f8b0cc366357ecc30cf353e0f7a693d256b1ef36621f04f",
+  "source_size_bytes": 161458,
+  "markdown_size_bytes": 28352,
+  "line_count": 425,
+  "heading_count": 0,
+  "word_count": 4209,
+  "title_guess": "Recent changes in disclosure regulation Description and evidence",
+  "authors_guess": "Bethel",
+  "year_guess": "2007",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

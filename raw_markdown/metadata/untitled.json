@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "untitled",
+  "source_pdf": "raw_pdfs\\\u91d1\u878d\u76d1\u7ba1\u79d1\u6280\u5316\u4e0e\u4e2d\u56fd\u8d44\u672c\u5e02\u573a\u4fe1\u606f\u6548\u7387_\u5f20\u96ea\u5f6c.pdf",
+  "source_pdf_name": "\u91d1\u878d\u76d1\u7ba1\u79d1\u6280\u5316\u4e0e\u4e2d\u56fd\u8d44\u672c\u5e02\u573a\u4fe1\u606f\u6548\u7387_\u5f20\u96ea\u5f6c.pdf",
+  "markdown_file": "raw_markdown\\papers\\untitled.md",
+  "metadata_file": "raw_markdown\\metadata\\untitled.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\\u91d1\u878d\u76d1\u7ba1\u79d1\u6280\u5316\u4e0e\u4e2d\u56fd\u8d44\u672c\u5e02\u573a\u4fe1\u606f\u6548\u7387_\u5f20\u96ea\u5f6c.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\untitled.md"
+  ],
+  "converted_at": "2026-07-07T18:23:42+08:00",
+  "source_sha256": "1b305ba65f49d03dcab21c9e30cef63dd8ff9ee0e840caffc925b60b1d555e25",
+  "source_size_bytes": 437779,
+  "markdown_size_bytes": 105368,
+  "line_count": 1013,
+  "heading_count": 0,
+  "word_count": 2098,
+  "title_guess": "\u91d1\u878d\u76d1\u7ba1\u79d1\u6280\u5316\u4e0e\u4e2d\u56fd\u8d44\u672c\u5e02\u573a\u4fe1\u606f\u6548\u7387_\u5f20\u96ea\u5f6c",
+  "authors_guess": "",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

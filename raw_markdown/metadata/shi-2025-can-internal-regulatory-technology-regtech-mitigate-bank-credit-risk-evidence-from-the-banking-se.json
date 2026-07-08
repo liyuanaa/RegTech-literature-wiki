@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "shi-2025-can-internal-regulatory-technology-regtech-mitigate-bank-credit-risk-evidence-from-the-banking-se",
+  "source_pdf": "raw_pdfs\\Shi \u7b49 - 2025 - Can internal regulatory technology (RegTech) mitigate bank credit risk Evidence from the banking se.pdf",
+  "source_pdf_name": "Shi \u7b49 - 2025 - Can internal regulatory technology (RegTech) mitigate bank credit risk Evidence from the banking se.pdf",
+  "markdown_file": "raw_markdown\\papers\\shi-2025-can-internal-regulatory-technology-regtech-mitigate-bank-credit-risk-evidence-from-the-banking-se.md",
+  "metadata_file": "raw_markdown\\metadata\\shi-2025-can-internal-regulatory-technology-regtech-mitigate-bank-credit-risk-evidence-from-the-banking-se.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Shi \u7b49 - 2025 - Can internal regulatory technology (RegTech) mitigate bank credit risk Evidence from the banking se.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\shi-2025-can-internal-regulatory-technology-regtech-mitigate-bank-credit-risk-evidence-from-the-banking-se.md"
+  ],
+  "converted_at": "2026-07-07T18:22:45+08:00",
+  "source_sha256": "93c3dedf66be55d1e112885f166427a13d68657217478fbad720a70c1fcb43e8",
+  "source_size_bytes": 1316636,
+  "markdown_size_bytes": 130301,
+  "line_count": 1308,
+  "heading_count": 0,
+  "word_count": 16503,
+  "title_guess": "Can internal regulatory technology (RegTech) mitigate bank credit risk Evidence from the banking se",
+  "authors_guess": "Shi \u7b49",
+  "year_guess": "2025",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

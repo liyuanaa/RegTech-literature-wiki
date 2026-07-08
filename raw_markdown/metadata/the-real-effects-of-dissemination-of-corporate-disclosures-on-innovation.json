@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "the-real-effects-of-dissemination-of-corporate-disclosures-on-innovation",
+  "source_pdf": "raw_pdfs\\The Real Effects of Dissemination of Corporate Disclosures on Innovation.pdf",
+  "source_pdf_name": "The Real Effects of Dissemination of Corporate Disclosures on Innovation.pdf",
+  "markdown_file": "raw_markdown\\papers\\the-real-effects-of-dissemination-of-corporate-disclosures-on-innovation.md",
+  "metadata_file": "raw_markdown\\metadata\\the-real-effects-of-dissemination-of-corporate-disclosures-on-innovation.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\The Real Effects of Dissemination of Corporate Disclosures on Innovation.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\the-real-effects-of-dissemination-of-corporate-disclosures-on-innovation.md"
+  ],
+  "converted_at": "2026-07-07T18:23:06+08:00",
+  "source_sha256": "22e3948fb74adbe9e8e34b2907728901964bbf3a869fe4682e12fd9b28d869eb",
+  "source_size_bytes": 918887,
+  "markdown_size_bytes": 161543,
+  "line_count": 2129,
+  "heading_count": 1,
+  "word_count": 19348,
+  "title_guess": "The Real Effects of Dissemination of Corporate Disclosures on Innovation",
+  "authors_guess": "",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

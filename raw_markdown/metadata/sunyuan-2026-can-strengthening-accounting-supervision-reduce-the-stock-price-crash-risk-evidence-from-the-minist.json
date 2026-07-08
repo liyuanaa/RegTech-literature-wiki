@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "sunyuan-2026-can-strengthening-accounting-supervision-reduce-the-stock-price-crash-risk-evidence-from-the-minist",
+  "source_pdf": "raw_pdfs\\Sun\u548cYuan - 2026 - Can strengthening accounting supervision reduce the stock price crash risk Evidence from the minist.pdf",
+  "source_pdf_name": "Sun\u548cYuan - 2026 - Can strengthening accounting supervision reduce the stock price crash risk Evidence from the minist.pdf",
+  "markdown_file": "raw_markdown\\papers\\sunyuan-2026-can-strengthening-accounting-supervision-reduce-the-stock-price-crash-risk-evidence-from-the-minist.md",
+  "metadata_file": "raw_markdown\\metadata\\sunyuan-2026-can-strengthening-accounting-supervision-reduce-the-stock-price-crash-risk-evidence-from-the-minist.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Sun\u548cYuan - 2026 - Can strengthening accounting supervision reduce the stock price crash risk Evidence from the minist.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\sunyuan-2026-can-strengthening-accounting-supervision-reduce-the-stock-price-crash-risk-evidence-from-the-minist.md"
+  ],
+  "converted_at": "2026-07-07T18:22:57+08:00",
+  "source_sha256": "c255ea6cacda511ab624ab5dca773329712e05b72dc43e465183dcc97781d548",
+  "source_size_bytes": 915946,
+  "markdown_size_bytes": 97941,
+  "line_count": 1511,
+  "heading_count": 0,
+  "word_count": 11796,
+  "title_guess": "Can strengthening accounting supervision reduce the stock price crash risk Evidence from the minist",
+  "authors_guess": "Sun\u548cYuan",
+  "year_guess": "2026",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

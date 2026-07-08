@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga",
+  "source_pdf": "raw_pdfs\\Ni \u7b49 - 2021 - Does Modern Information Technology Attenuate Managerial Information Hoarding Evidence from the EDGA.pdf",
+  "source_pdf_name": "Ni \u7b49 - 2021 - Does Modern Information Technology Attenuate Managerial Information Hoarding Evidence from the EDGA.pdf",
+  "markdown_file": "raw_markdown\\papers\\ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga.md",
+  "metadata_file": "raw_markdown\\metadata\\ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Ni \u7b49 - 2021 - Does Modern Information Technology Attenuate Managerial Information Hoarding Evidence from the EDGA.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga.md"
+  ],
+  "converted_at": "2026-07-07T18:22:30+08:00",
+  "source_sha256": "15eb71d79a4fb0616bd0429914dcade26fee07343c3c9fa56111c8732463b90b",
+  "source_size_bytes": 657291,
+  "markdown_size_bytes": 87616,
+  "line_count": 1052,
+  "heading_count": 0,
+  "word_count": 11443,
+  "title_guess": "Does Modern Information Technology Attenuate Managerial Information Hoarding Evidence from the EDGA",
+  "authors_guess": "Ni \u7b49",
+  "year_guess": "2021",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

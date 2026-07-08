@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information",
+  "source_pdf": "raw_pdfs\\Sran \u7b49 - 2024 - The Capital Market Effects of Centralizing Regulated Financial Information.pdf",
+  "source_pdf_name": "Sran \u7b49 - 2024 - The Capital Market Effects of Centralizing Regulated Financial Information.pdf",
+  "markdown_file": "raw_markdown\\papers\\sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information.md",
+  "metadata_file": "raw_markdown\\metadata\\sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Sran \u7b49 - 2024 - The Capital Market Effects of Centralizing Regulated Financial Information.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information.md"
+  ],
+  "converted_at": "2026-07-07T18:22:49+08:00",
+  "source_sha256": "2b8ec157e122b5cac80c04773adc31b7d6112098359153b391722d02189936ce",
+  "source_size_bytes": 700937,
+  "markdown_size_bytes": 130051,
+  "line_count": 2748,
+  "heading_count": 1,
+  "word_count": 8042,
+  "title_guess": "The Capital Market Effects of Centralizing Regulated Financial Information",
+  "authors_guess": "Sran \u7b49",
+  "year_guess": "2024",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

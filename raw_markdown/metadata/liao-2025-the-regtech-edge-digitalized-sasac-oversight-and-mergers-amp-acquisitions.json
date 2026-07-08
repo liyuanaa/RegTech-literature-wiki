@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions",
+  "source_pdf": "raw_pdfs\\Liao \u7b49 - 2025 - The RegTech edge Digitalized SASAC oversight and mergers &amp; acquisitions.pdf",
+  "source_pdf_name": "Liao \u7b49 - 2025 - The RegTech edge Digitalized SASAC oversight and mergers &amp; acquisitions.pdf",
+  "markdown_file": "raw_markdown\\papers\\liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions.md",
+  "metadata_file": "raw_markdown\\metadata\\liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Liao \u7b49 - 2025 - The RegTech edge Digitalized SASAC oversight and mergers &amp; acquisitions.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions.md"
+  ],
+  "converted_at": "2026-07-07T18:22:15+08:00",
+  "source_sha256": "184fbaf0fc649923e19b042fb095df2f21c9aa00f308fc66a4505d9e78badcc7",
+  "source_size_bytes": 1373680,
+  "markdown_size_bytes": 130998,
+  "line_count": 1909,
+  "heading_count": 2,
+  "word_count": 15067,
+  "title_guess": "The RegTech edge Digitalized SASAC oversight and mergers &amp; acquisitions",
+  "authors_guess": "Liao \u7b49",
+  "year_guess": "2025",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china",
+  "source_pdf": "raw_pdfs\\Chan \u7b49 - 2025 - Does FinTech coverage improve the pricing efficiency of capital market Evidence from China.pdf",
+  "source_pdf_name": "Chan \u7b49 - 2025 - Does FinTech coverage improve the pricing efficiency of capital market Evidence from China.pdf",
+  "markdown_file": "raw_markdown\\papers\\chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china.md",
+  "metadata_file": "raw_markdown\\metadata\\chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Chan \u7b49 - 2025 - Does FinTech coverage improve the pricing efficiency of capital market Evidence from China.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china.md"
+  ],
+  "converted_at": "2026-07-07T18:20:25+08:00",
+  "source_sha256": "0dc3902c33ee762bdb2ae8f7443b689668edf34e6787fe6e1f4b5f58b64dc4e7",
+  "source_size_bytes": 998714,
+  "markdown_size_bytes": 134856,
+  "line_count": 1449,
+  "heading_count": 0,
+  "word_count": 5509,
+  "title_guess": "Does FinTech coverage improve the pricing efficiency of capital market Evidence from China",
+  "authors_guess": "Chan \u7b49",
+  "year_guess": "2025",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

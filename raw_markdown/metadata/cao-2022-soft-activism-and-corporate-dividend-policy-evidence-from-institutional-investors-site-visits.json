@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "cao-2022-soft-activism-and-corporate-dividend-policy-evidence-from-institutional-investors-site-visits",
+  "source_pdf": "raw_pdfs\\Cao \u7b49 - 2022 - Soft activism and corporate dividend policy Evidence from institutional investors site visits.pdf",
+  "source_pdf_name": "Cao \u7b49 - 2022 - Soft activism and corporate dividend policy Evidence from institutional investors site visits.pdf",
+  "markdown_file": "raw_markdown\\papers\\cao-2022-soft-activism-and-corporate-dividend-policy-evidence-from-institutional-investors-site-visits.md",
+  "metadata_file": "raw_markdown\\metadata\\cao-2022-soft-activism-and-corporate-dividend-policy-evidence-from-institutional-investors-site-visits.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Cao \u7b49 - 2022 - Soft activism and corporate dividend policy Evidence from institutional investors site visits.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\cao-2022-soft-activism-and-corporate-dividend-policy-evidence-from-institutional-investors-site-visits.md"
+  ],
+  "converted_at": "2026-07-07T18:20:20+08:00",
+  "source_sha256": "92c2de696a97582049d26b104ff1797dbfe254e4c94ff03348a8905fc9eff8fa",
+  "source_size_bytes": 2549144,
+  "markdown_size_bytes": 100897,
+  "line_count": 1041,
+  "heading_count": 0,
+  "word_count": 13079,
+  "title_guess": "Soft activism and corporate dividend policy Evidence from institutional investors site visits",
+  "authors_guess": "Cao \u7b49",
+  "year_guess": "2022",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

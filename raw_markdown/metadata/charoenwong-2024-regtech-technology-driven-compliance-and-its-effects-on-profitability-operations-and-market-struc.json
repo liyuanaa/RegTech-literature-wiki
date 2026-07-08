@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "charoenwong-2024-regtech-technology-driven-compliance-and-its-effects-on-profitability-operations-and-market-struc",
+  "source_pdf": "raw_pdfs\\Charoenwong \u7b49 - 2024 - RegTech Technology-driven compliance and its effects on profitability, operations, and market struc.pdf",
+  "source_pdf_name": "Charoenwong \u7b49 - 2024 - RegTech Technology-driven compliance and its effects on profitability, operations, and market struc.pdf",
+  "markdown_file": "raw_markdown\\papers\\charoenwong-2024-regtech-technology-driven-compliance-and-its-effects-on-profitability-operations-and-market-struc.md",
+  "metadata_file": "raw_markdown\\metadata\\charoenwong-2024-regtech-technology-driven-compliance-and-its-effects-on-profitability-operations-and-market-struc.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Charoenwong \u7b49 - 2024 - RegTech Technology-driven compliance and its effects on profitability, operations, and market struc.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\charoenwong-2024-regtech-technology-driven-compliance-and-its-effects-on-profitability-operations-and-market-struc.md"
+  ],
+  "converted_at": "2026-07-07T18:20:32+08:00",
+  "source_sha256": "caca4adeb6a7b0d711353770ff8cb32fe06f945e2f4218b8ee81b585f938baaa",
+  "source_size_bytes": 1755417,
+  "markdown_size_bytes": 113043,
+  "line_count": 1125,
+  "heading_count": 0,
+  "word_count": 15455,
+  "title_guess": "RegTech Technology-driven compliance and its effects on profitability, operations, and market struc",
+  "authors_guess": "Charoenwong \u7b49",
+  "year_guess": "2024",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

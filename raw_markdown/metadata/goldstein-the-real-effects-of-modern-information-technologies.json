@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "goldstein-the-real-effects-of-modern-information-technologies",
+  "source_pdf": "raw_pdfs\\Goldstein \u7b49 - The Real Effects of Modern Information Technologies.pdf",
+  "source_pdf_name": "Goldstein \u7b49 - The Real Effects of Modern Information Technologies.pdf",
+  "markdown_file": "raw_markdown\\papers\\goldstein-the-real-effects-of-modern-information-technologies.md",
+  "metadata_file": "raw_markdown\\metadata\\goldstein-the-real-effects-of-modern-information-technologies.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Goldstein \u7b49 - The Real Effects of Modern Information Technologies.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\goldstein-the-real-effects-of-modern-information-technologies.md"
+  ],
+  "converted_at": "2026-07-07T18:21:26+08:00",
+  "source_sha256": "73b5ff62a76537d1887d02f25f05b77dfd9b73690f693ba3624e21c0b29ddcef",
+  "source_size_bytes": 764018,
+  "markdown_size_bytes": 160894,
+  "line_count": 2154,
+  "heading_count": 0,
+  "word_count": 18790,
+  "title_guess": "The Real Effects of Modern Information Technologies",
+  "authors_guess": "Goldstein \u7b49",
+  "year_guess": "",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}

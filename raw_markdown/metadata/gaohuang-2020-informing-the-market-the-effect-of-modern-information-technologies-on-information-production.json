@@ -1,0 +1,27 @@
+{
+  "canonical_slug": "gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production",
+  "source_pdf": "raw_pdfs\\Gao\u548cHuang - 2020 - Informing the Market The Effect of Modern Information Technologies on Information Production.pdf",
+  "source_pdf_name": "Gao\u548cHuang - 2020 - Informing the Market The Effect of Modern Information Technologies on Information Production.pdf",
+  "markdown_file": "raw_markdown\\papers\\gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production.md",
+  "metadata_file": "raw_markdown\\metadata\\gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production.json",
+  "conversion_tool": "markitdown",
+  "conversion_command": [
+    "markitdown",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_pdfs\\Gao\u548cHuang - 2020 - Informing the Market The Effect of Modern Information Technologies on Information Production.pdf",
+    "-o",
+    "E:\\\u79d1\u7814\u79ef\u7d2f\\RegTech-literature-wiki\\raw_markdown\\papers\\gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production.md"
+  ],
+  "converted_at": "2026-07-07T18:21:12+08:00",
+  "source_sha256": "da123c0d29659499c965d76258112b70fae2e4ec13949b3a63b3f453266c432f",
+  "source_size_bytes": 402864,
+  "markdown_size_bytes": 178065,
+  "line_count": 2847,
+  "heading_count": 6,
+  "word_count": 9826,
+  "title_guess": "Informing the Market The Effect of Modern Information Technologies on Information Production",
+  "authors_guess": "Gao\u548cHuang",
+  "year_guess": "2020",
+  "conversion_notes": [],
+  "markitdown_stdout": "",
+  "markitdown_stderr": ""
+}
