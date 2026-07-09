@@ -41,7 +41,11 @@ jobs:
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
         with:
-          version: 10
+          # Pin to the exact version verified locally. pnpm reads build-script
+          # config (strictDepBuilds, ignoredBuiltDependencies) from
+          # pnpm-workspace.yaml on 10/11; the package.json `pnpm` field is
+          # ignored on 11. Matching the local version keeps CI behaviour identical.
+          version: 11.10.0
 
       - name: Setup Node
         uses: actions/setup-node@v4
