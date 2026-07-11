@@ -36,11 +36,17 @@ Heterogeneity and channel analysis is suggestive, not dispositive, and the corpu
 
 > **Current assessment (2026-07):** The two-step move — average effect, then heterogeneity plus channel — is the corpus's dominant mechanism-identification practice and its results are internally consistent, but the mechanism claims rest on the standard mediation assumptions and should be read as strongly suggestive rather than settled. The most credible papers quantify the mediated share, corroborate it with theory-consistent heterogeneity, and defend the design with PSM, placebo, and IV in combination.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/regtech-regulatory-technology]]
-- Mechanisms: [[mechanisms/information-processing-cost-reduction]], [[mechanisms/information-asymmetry-reduction]], [[mechanisms/regulatory-oversight-enhancement]], [[mechanisms/disclosure-behavior-change]]
-- Debates: [[debates/intended-versus-unintended-consequences]], [[debates/real-effects-of-information-technology]]
-- Synthesis: [[synthesis/china-regtech-ecosystem]], [[synthesis/regtech-and-capital-market-outcomes]]
-- Methods / Measures: [[methods/staggered-difference-in-differences]], [[methods/event-study-methodology]], [[measures/regtech-intensity-and-adoption-measures]], [[measures/information-production-measures]]
-- Major sources: [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]], [[chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china]], [[xia-2026-does-regulation-technology-facilitate-regulatory-oversight]], [[shi-2025-can-internal-regulatory-technology-regtech-mitigate-bank-credit-risk-evidence-from-the-banking-se]], [[lai-regtech-adoption-and-the-cost-of-capital]], [[dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence]]
+1. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+2. Chan, K. C., Chen, L., Huang, J., & Li, Y. (2025). Does FinTech coverage improve the pricing efficiency of capital market? evidence from China. *Journal of Banking and Finance*, *172*, 107396.
+3. Xia, C., Yang, J., Jia, F., & Chan, K. C. (2026). Does regulation technology facilitate regulatory oversight? *International Review of Financial Analysis*, *117*, 105268. https://doi.org/10.1016/j.irfa.2026.105268
+4. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+5. Shi, Z., Xia, Y., He, L., Sun, N., & Zheng, Q. (2025). Can internal regulatory technology (RegTech) mitigate bank credit risk? evidence from the banking sector in China. *Research in International Business and Finance*, *75*, 102780.
+6. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+7. Li, D., Ni, X., & Yin, D. (2022). Is cash still king after going digital? mandatory disclosure dissemination and responsive corporate savings.
+8. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+9. Sun, Y., & Yuan, W. (2026). Can strengthening accounting supervision reduce the stock price crash risk? evidence from the ministry of finance's pilot program. *China Journal of Accounting Research*, 100484. https://doi.org/10.1016/j.cjar.2026.100484
+10. Xia, C., Ye, Y., & Yu, H. (2025). RegTech and regulators' error detection activities: Evidence from China. *Finance Research Letters*, *78*, 107198.
+11. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.

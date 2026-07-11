@@ -48,14 +48,19 @@ The pattern across decisions resolves into four channels pulling in two directio
 
 Three questions remain live. First, *reconciling investment-up with R&D-down* requires a settled account of when the financing channel outweighs the proprietary-cost channel — currently inferred from the differing spillover exposure of capex versus R&D but not directly measured. Second, the *external validity of EDGAR* to modern centralized systems is uncertain: the flagship real-effects results come from a 1993–1996 shock, and whether firms would respond identically to a contemporary CEDS in an information-saturated environment is unresolved. Third, the *public-firm-versus-SOE and dissemination-versus-oversight asymmetry* surfaced by [[liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions]] — where an oversight-oriented RegTech improves the very deal outcomes that a dissemination-oriented RegTech degrades ([[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]]) — suggests the real effects of RegTech depend on institutional design in ways the corpus has only begun to map.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-**Concepts:** [[concepts/edgar-system]] · [[concepts/regtech-regulatory-technology]] · [[concepts/information-dissemination-technologies]] · [[concepts/stock-price-crash-risk]]
-
-**Mechanisms:** [[mechanisms/information-asymmetry-reduction]] · [[mechanisms/disclosure-behavior-change]] · [[mechanisms/information-processing-cost-reduction]] · [[mechanisms/regulatory-oversight-enhancement]]
-
-**Debates:** [[debates/real-effects-of-information-technology]] · [[debates/intended-versus-unintended-consequences]] · [[debates/regtech-costs-versus-benefits]]
-
-**Synthesis:** [[synthesis/regtech-and-capital-market-outcomes]] · [[synthesis/edgar-literature-landscape]] · [[synthesis/china-regtech-ecosystem]]
-
-**Major sources:** [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]] · [[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]] · [[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]] · [[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]] · [[guo-2023-does-edgar-implementation-affect-disclosure]] · [[trinh-2025-the-effect-of-modern-information-technology-on-corporate-payout-policy-evidence-from-edgar-implemen]] · [[liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions]] · [[the-real-effects-of-dissemination-of-corporate-disclosures-on-innovation]] · [[aobdia-edgar-implementation-unionization-and-strategic-disclosure]] · [[cao-2022-soft-activism-and-corporate-dividend-policy-evidence-from-institutional-investors-site-visits]]
+1. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+2. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+3. Gu, M., Li, D., & Ni, X. (2022). Too much to learn? the (un)intended consequences of RegTech development on mergers and acquisitions. *Journal of Corporate Finance*, *76*, 102276.
+4. Li, D., Ni, X., & Yin, D. (2022). Is cash still king after going digital? mandatory disclosure dissemination and responsive corporate savings.
+5. Guo, F., Jensen, T. K., & Liu, T. (2023). Does EDGAR implementation affect disclosure? https://ssrn.com/abstract=4640519
+6. Trinh, T. (2025). The effect of modern information technology on corporate payout policy: Evidence from EDGAR implementation. *Journal of Economic Studies*, *52*(5), 872–893.
+7. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+8. Chawla, M. (2025). The real effects of dissemination of corporate disclosures on innovation.
+9. Aobdia, D., Cheng, L., Tan, Q., & Wu, X. (2024). EDGAR implementation, unionization, and strategic disclosure.
+10. activ, S., & f, P. D. P. E. (2022). Soft activism and corporate dividend policy: Evidence from. *Journal of Corporate Finance*, *75*, 102221. https://doi.org/10.1016/j.jcorpfin.2022.102221
+11. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+12. Ahci, M., Martens, T., & Sextroh, C. J. (2025). Does information bundling enhance or impede managerial learning from capital markets?
+13. 71673318), Philoso, M. P. O. N. F. O., & No., S. S. O. C. (. (2021). 71673318) and the major program of national fund of philosophy and social science of China (project no.. https://ssrn.com/abstract=4167782

@@ -44,10 +44,15 @@ The unresolved net-welfare question is less a disagreement about facts than a co
 
 The central open problem is whether the benefits of centralized disclosure reach the small firms that bear the heaviest compliance costs, or whether the two effects accrue to different populations — investors and large incumbents gaining while mid-sized and small firms pay. Closely related is the concentration-versus-efficiency tradeoff: if compliance technology systematically advantages scale, the liquidity and cost-of-capital benefits may be partly capitalized into a more concentrated market structure rather than shared broadly ([[charoenwong-2024-regtech-technology-driven-compliance-and-its-effects-on-profitability-operations-and-market-struc]]; [[trebbi-2026-the-cost-of-regulatory-compliance-in-the-united-states]]). Resolving these requires studies that observe the same firms' compliance costs and market benefits jointly — a design the current corpus does not yet supply.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/regtech-regulatory-technology]], [[concepts/edgar-system]], [[concepts/oam-officially-appointed-mechanisms]]
-- Mechanisms: [[mechanisms/information-processing-cost-reduction]], [[mechanisms/regulatory-oversight-enhancement]], [[mechanisms/information-asymmetry-reduction]]
-- Debates: [[debates/real-effects-of-information-technology]], [[debates/intended-versus-unintended-consequences]]
-- Synthesis: [[synthesis/regtech-and-capital-market-outcomes]], [[synthesis/regtech-and-firm-behavior]], [[synthesis/china-regtech-ecosystem]]
-- Major sources: [[charoenwong-2024-regtech-technology-driven-compliance-and-its-effects-on-profitability-operations-and-market-struc]], [[trebbi-2026-the-cost-of-regulatory-compliance-in-the-united-states]], [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]], [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]]
+1. Charoenwong, B., Kowaleski, Z. T., Kwan, A., & Sutherland, A. G. (2024). RegTech: Technology-driven compliance and its effects on profitability, operations, and market structure. *Journal of Financial Economics*, *154*, 103792. https://doi.org/10.1016/j.jfineco.2024.103792
+2. Trebbi, F., Zhang, M. B., & Simkovic, M. (2026). The cost of regulatory compliance in the United States. *Review of Financial Studies*. https://doi.org/10.1093/rfs/hhag046
+3. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+4. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+5. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+6. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+7. Xia, C., Yang, J., Jia, F., & Chan, K. C. (2026). Does regulation technology facilitate regulatory oversight? *International Review of Financial Analysis*, *117*, 105268. https://doi.org/10.1016/j.irfa.2026.105268
+8. Xia, C., Ye, Y., & Yu, H. (2025). RegTech and regulators' error detection activities: Evidence from China. *Finance Research Letters*, *78*, 107198.
+9. Brüggemann, U., Kaul, A., Leuz, C., & Werner, I. M. (2018). The twilight zone: OTC regulatory regimes and market quality. *Review of Financial Studies*, *31*(3), 898–942.

@@ -48,10 +48,23 @@ Several questions remain open. The long-run equilibrium effects of EDGAR beyond 
 
 > **Current assessment (2026-07):** The EDGAR literature has matured from establishing that effects exist to unpacking the mechanisms (processing costs, proprietary costs, equity financing, managerial incentives) and mapping their boundary conditions. Future work is shifting toward welfare analysis and the interaction of EDGAR with later RegTech layers.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[information-dissemination-technologies]], [[regtech-regulatory-technology]], [[stock-price-crash-risk]], [[oam-officially-appointed-mechanisms]]
-- Mechanisms: [[information-processing-cost-reduction]], [[information-asymmetry-reduction]], [[disclosure-behavior-change]], [[regulatory-oversight-enhancement]]
-- Debates: [[real-effects-of-information-technology]], [[regtech-costs-versus-benefits]], [[intended-versus-unintended-consequences]]
-- Synthesis: [[edgar-literature-landscape]], [[regtech-and-capital-market-outcomes]], [[regtech-and-firm-behavior]]
-- Major sources: [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]], [[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]], [[guo-2023-does-edgar-implementation-affect-disclosure]], [[gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production]], [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]], [[lai-regtech-adoption-and-the-cost-of-capital]], [[trinh-2025-the-effect-of-modern-information-technology-on-corporate-payout-policy-evidence-from-edgar-implemen]], [[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]]
+1. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+2. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+3. Guo, F., Jensen, T. K., & Liu, T. (2023). Does EDGAR implementation affect disclosure? https://ssrn.com/abstract=4640519
+4. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+5. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+6. Trinh, T. (2025). The effect of modern information technology on corporate payout policy: Evidence from EDGAR implementation. *Journal of Economic Studies*, *52*(5), 872–893.
+7. Gu, M., Li, D., & Ni, X. (2022). Too much to learn? the (un)intended consequences of RegTech development on mergers and acquisitions. *Journal of Corporate Finance*, *76*, 102276.
+8. Chi, S., Jin, H., Cui, S., Owens, E., & Ton, K. (2026). Information dissemination technologies and syndicate participant loan share: Evidence from EDGAR.
+9. Aobdia, D., Cheng, L., Tan, Q., & Wu, X. (2024). EDGAR implementation, unionization, and strategic disclosure.
+10. Onuk, C. B., Fodor, A., & Diavatopoulos, D. (2026). Does informing investors tip off competitors? evidence from the EDGAR log. *Review of Financial Economics*. https://doi.org/10.1002/rfe.70047
+11. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+12. Chen, H., Cohen, L., Gurun, U., Lou, D., & Malloy, C. (2020). IQ from IP: Simplifying search in portfolio choice. *Journal of Financial Economics*, *138*(1), 118–137.
+13. Li, D., Ni, X., & Yin, D. (2022). Is cash still king after going digital? mandatory disclosure dissemination and responsive corporate savings.
+14. Ahci, M., Martens, T., & Sextroh, C. J. (2025). Does information bundling enhance or impede managerial learning from capital markets?
+15. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+16. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+17. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.

@@ -48,10 +48,19 @@ The comparison across success and failure cases points to concrete, checkable de
 
 The open questions are predictive rather than descriptive. The field can catalogue unintended effects ex post but cannot yet say ex ante when strategic responses will dominate the intended ones, nor whether newer systems — designed with knowledge of these responses — anticipate and neutralize them or simply relocate the strategic behavior to a less-monitored margin ([[guo-2023-does-edgar-implementation-affect-disclosure]]; [[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]]). A further open question is whether the regulator-facing advantage is durable: once firms learn that an opaque supervisory system exists, they may probe its triggers over time, and whether the sign of the effect stays favorable as that learning proceeds remains untested ([[ye-if-you-can-catch-me-how-does-regulatory-technology-affect-stock-price-crash-risk]]).
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/edgar-system]], [[concepts/stock-price-crash-risk]], [[concepts/regtech-regulatory-technology]], [[concepts/oam-officially-appointed-mechanisms]]
-- Mechanisms: [[mechanisms/disclosure-behavior-change]], [[mechanisms/information-asymmetry-reduction]], [[mechanisms/regulatory-oversight-enhancement]]
-- Debates: [[debates/real-effects-of-information-technology]], [[debates/regtech-costs-versus-benefits]]
-- Synthesis: [[synthesis/regtech-and-firm-behavior]], [[synthesis/regtech-and-capital-market-outcomes]], [[synthesis/edgar-literature-landscape]]
-- Major sources: [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]], [[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]], [[guo-2023-does-edgar-implementation-affect-disclosure]], [[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]]
+1. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+2. Gu, M., Li, D., & Ni, X. (2022). Too much to learn? the (un)intended consequences of RegTech development on mergers and acquisitions. *Journal of Corporate Finance*, *76*, 102276.
+3. Guo, F., Jensen, T. K., & Liu, T. (2023). Does EDGAR implementation affect disclosure? https://ssrn.com/abstract=4640519
+4. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+5. 71673318), Philoso, M. P. O. N. F. O., & No., S. S. O. C. (. (2021). 71673318) and the major program of national fund of philosophy and social science of China (project no.. https://ssrn.com/abstract=4167782
+6. Li, D., Ni, X., & Yin, D. (2022). Is cash still king after going digital? mandatory disclosure dissemination and responsive corporate savings.
+7. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+8. Ye, Y., Xia, C., Yang, J., & Chan, K. C. (2026). If you can catch me: How does regulatory technology affect stock price crash risk? *China Finance Review International*.
+9. Aobdia, D., Cheng, L., Tan, Q., & Wu, X. (2024). EDGAR implementation, unionization, and strategic disclosure.
+10. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+11. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+12. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+13. Xia, C., Yang, J., Jia, F., & Chan, K. C. (2026). Does regulation technology facilitate regulatory oversight? *International Review of Financial Analysis*, *117*, 105268. https://doi.org/10.1016/j.irfa.2026.105268

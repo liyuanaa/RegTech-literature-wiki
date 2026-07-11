@@ -48,10 +48,15 @@ The field is settling on a heterogeneity-based reconciliation rather than a winn
 
 Two problems remain unresolved. The first is *external validity*: EDGAR is one investor-facing technology from the 1990s, and its lessons may not transfer to modern regulator-facing systems, machine-readable formats, or AI-era dissemination, a caution the anchor study itself flags. The second is *separating dissemination from content change*: as long as firms strategically adjust what they disclose in response to broader access ([[guo-2023-does-edgar-implementation-affect-disclosure]]), estimates that assume content invariance will conflate an access-cost shock with an endogenous reporting shock, and the true magnitude of the real-effect channels will stay partly hidden. Progress likely requires designs that observe disclosure content and real outcomes jointly, and settings that vary dissemination without inviting a strategic reporting response ([[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]]).
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/edgar-system]], [[concepts/information-dissemination-technologies]], [[concepts/regtech-regulatory-technology]]
-- Mechanisms: [[mechanisms/information-asymmetry-reduction]], [[mechanisms/information-processing-cost-reduction]], [[mechanisms/disclosure-behavior-change]]
-- Debates: [[debates/intended-versus-unintended-consequences]], [[debates/regtech-costs-versus-benefits]]
-- Synthesis: [[synthesis/regtech-and-firm-behavior]], [[synthesis/regtech-and-capital-market-outcomes]], [[synthesis/edgar-literature-landscape]]
-- Major sources: [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]], [[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]], [[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]], [[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]], [[gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production]]
+1. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+2. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+3. Gu, M., Li, D., & Ni, X. (2022). Too much to learn? the (un)intended consequences of RegTech development on mergers and acquisitions. *Journal of Corporate Finance*, *76*, 102276.
+4. Li, D., Ni, X., & Yin, D. (2022). Is cash still king after going digital? mandatory disclosure dissemination and responsive corporate savings.
+5. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+6. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+7. Ahci, M., Martens, T., & Sextroh, C. J. (2025). Does information bundling enhance or impede managerial learning from capital markets?
+8. Trinh, T. (2025). The effect of modern information technology on corporate payout policy: Evidence from EDGAR implementation. *Journal of Economic Studies*, *52*(5), 872–893.
+9. Guo, F., Jensen, T. K., & Liu, T. (2023). Does EDGAR implementation affect disclosure? https://ssrn.com/abstract=4640519

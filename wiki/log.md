@@ -15,6 +15,16 @@ Append-only log of all wiki operations.
 
 *Log entries appear below as the wiki grows.*
 
+## [2026-07-11] lint | Full lint pass — 1 issue found (log.md orphan, expected), 0 fixed; APA references added to 24 pages
+- py_compile scripts/*.py: PASS
+- validate_frontmatter wiki: PASS
+- check_orphans wiki: 1 orphan (wiki/log.md — expected utility file, no action)
+- export_metadata: PASS
+- APA reference sections added to all 24 synthesis/concept/debate/mechanism/measure/method pages via scripts/add_apa_references.py
+- Citation database: 37 papers indexed (scripts/citation_data.json — hardcoded, authoritative)
+- Search index rebuilt: web/public/wiki-index.json (26 pages)
+- Deployed to https://liyuanaa.github.io/RegTech-literature-wiki/ via git push → GitHub Actions
+
 ## [2026-07-07] wiki-build | 2 rounds, 24 synthesis pages
 - Workspace: agent_tasks/wikipedia-rewrite_202607071817/
 - New papers converted: 34 (raw_pdfs/ → raw_markdown/papers/)

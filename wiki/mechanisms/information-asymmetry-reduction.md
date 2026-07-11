@@ -44,10 +44,16 @@ Whether asymmetry reduction dominates depends on investor composition and pre-ex
 
 > **Current assessment (2026-07):** The weight of evidence is that firm-investor asymmetry reduction dominates for opaque firms — the liquidity and cost-of-capital gains are robust and concentrate exactly where the pre-existing gap is widest ([[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]]; [[lai-regtech-adoption-and-the-cost-of-capital]]; [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]]). But the revelatory-efficiency and investor-investor asymmetry losses are real and well-identified ([[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]]; [[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]]; [[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]]), so the mechanism is best described as net-beneficial-but-not-monotonic. The regulator-firm dimension is newer and its evidence base thinner; see [[mechanisms/regulatory-oversight-enhancement]].
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/edgar-system]], [[concepts/oam-officially-appointed-mechanisms]], [[concepts/regtech-regulatory-technology]], [[concepts/information-dissemination-technologies]]
-- Mechanisms: [[mechanisms/information-processing-cost-reduction]], [[mechanisms/regulatory-oversight-enhancement]], [[mechanisms/disclosure-behavior-change]]
-- Debates: [[debates/real-effects-of-information-technology]], [[debates/intended-versus-unintended-consequences]]
-- Synthesis: [[synthesis/regtech-and-capital-market-outcomes]], [[synthesis/regtech-and-firm-behavior]], [[synthesis/china-regtech-ecosystem]]
-- Major sources: [[lai-regtech-adoption-and-the-cost-of-capital]], [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]], [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]], [[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]], [[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]], [[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]], [[liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions]]
+1. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+2. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+3. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+4. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+5. Xia, C., Yang, J., Jia, F., & Chan, K. C. (2026). Does regulation technology facilitate regulatory oversight? *International Review of Financial Analysis*, *117*, 105268. https://doi.org/10.1016/j.irfa.2026.105268
+6. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+7. Li, D., Ni, X., & Yin, D. (2022). Is cash still king after going digital? mandatory disclosure dissemination and responsive corporate savings.
+8. Gu, M., Li, D., & Ni, X. (2022). Too much to learn? the (un)intended consequences of RegTech development on mergers and acquisitions. *Journal of Corporate Finance*, *76*, 102276.
+9. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+10. Ye, Y., Xia, C., Yang, J., & Chan, K. C. (2026). If you can catch me: How does regulatory technology affect stock price crash risk? *China Finance Review International*.

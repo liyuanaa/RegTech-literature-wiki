@@ -48,14 +48,11 @@ Because only three papers in the corpus operationalize a cost-of-equity measure 
 
 Cross-study cost-of-capital magnitudes are only loosely comparable, for reasons that compound. First, model choice: a composite of four ICC models in excess of the risk-free rate ([[lai-regtech-adoption-and-the-cost-of-capital]]) is not the same object as a GLS-only ICC ([[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]]) or a bare PEG estimator ([[chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china]]), and the residual-income and abnormal-earnings-growth families can move differently in the same data. Second, the excess-of-risk-free convention: Lai reports COC net of the one-month T-bill rate, so its level and any comparison to a gross ICC differ by the prevailing risk-free rate. Third, analyst-forecast dependence: every ICC restricts the sample to firms with I/B/E/S coverage and inherits whatever bias those forecasts carry, so Chan's small China coefficients and Lai's basis-point US effects reflect different forecast ecosystems as much as different treatments. Fourth, the equity-versus-debt asymmetry: a forward-looking equity ICC and a backward-looking interest-over-debt COD are not on the same conceptual footing, and neither is comparable to a TFP growth rate or an NPL ratio. *The practical rule is to compare directions and within-study standardized effects rather than raw basis-point figures, and to read the −39.5 bps (Lai), −0.168 to −0.195 pp (Goldstein), and −0.002 (Chan) magnitudes as qualitatively convergent evidence of a lower required return rather than as directly commensurable quantities.*
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-**Concepts:** [[concepts/regtech-regulatory-technology]]; [[concepts/edgar-system]]
-
-**Mechanisms:** [[mechanisms/information-asymmetry-reduction]]; [[mechanisms/information-processing-cost-reduction]]
-
-**Measures (siblings):** [[measures/market-liquidity-measures]]; [[measures/information-production-measures]]
-
-**Synthesis:** [[synthesis/regtech-and-capital-market-outcomes]]
-
-**Major sources:** [[lai-regtech-adoption-and-the-cost-of-capital]]; [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]]; [[chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china]]; [[liuzhang-2024-the-productivity-effect-of-digital-financial-reporting]]; [[shi-2025-can-internal-regulatory-technology-regtech-mitigate-bank-credit-risk-evidence-from-the-banking-se]]
+1. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+2. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+3. Chan, K. C., Chen, L., Huang, J., & Li, Y. (2025). Does FinTech coverage improve the pricing efficiency of capital market? evidence from China. *Journal of Banking and Finance*, *172*, 107396.
+4. Liu, Z., & Zhang, N. (2024). The productivity effect of digital financial reporting. *Review of Accounting Studies*, *29*, 2350–2390. https://doi.org/10.1007/s11142-022-09737-6
+5. Shi, Z., Xia, Y., He, L., Sun, N., & Zheng, Q. (2025). Can internal regulatory technology (RegTech) mitigate bank credit risk? evidence from the banking sector in China. *Research in International Business and Finance*, *75*, 102780.

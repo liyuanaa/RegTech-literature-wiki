@@ -48,10 +48,18 @@ A feature that distinguishes centralization from a simple firm-level transparenc
 
 Open problems include the equilibrium effects of near-universal CEDS adoption, once no jurisdiction retains a high-cost baseline; the role of complementary technologies such as XBRL standardization and AI-driven analysis in further lowering integration costs; long-run effects on market structure and industry concentration, given the innovation-reallocation evidence; and the optimal CEDS design when proprietary-cost exposure is heterogeneous across firms and industries ([[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]]; [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]]; [[liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions]]).
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[edgar-system]], [[oam-officially-appointed-mechanisms]], [[regtech-regulatory-technology]], [[stock-price-crash-risk]]
-- Mechanisms: [[information-processing-cost-reduction]], [[information-asymmetry-reduction]], [[disclosure-behavior-change]], [[regulatory-oversight-enhancement]]
-- Debates: [[real-effects-of-information-technology]], [[regtech-costs-versus-benefits]], [[intended-versus-unintended-consequences]]
-- Synthesis: [[edgar-literature-landscape]], [[china-regtech-ecosystem]], [[regtech-and-capital-market-outcomes]], [[regtech-and-firm-behavior]]
-- Major sources: [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]], [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]], [[dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence]], [[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]], [[liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions]], [[gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production]]
+1. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+2. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+3. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+4. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+5. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+6. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+7. Guo, F., Jensen, T. K., & Liu, T. (2023). Does EDGAR implementation affect disclosure? https://ssrn.com/abstract=4640519
+8. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+9. Chen, H., Cohen, L., Gurun, U., Lou, D., & Malloy, C. (2020). IQ from IP: Simplifying search in portfolio choice. *Journal of Financial Economics*, *138*(1), 118–137.
+10. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+11. Chi, S., Jin, H., Cui, S., Owens, E., & Ton, K. (2026). Information dissemination technologies and syndicate participant loan share: Evidence from EDGAR.
+12. Trinh, T. (2025). The effect of modern information technology on corporate payout policy: Evidence from EDGAR implementation. *Journal of Economic Studies*, *52*(5), 872–893.

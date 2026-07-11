@@ -42,10 +42,15 @@ The upshot is that cross-study magnitudes are not directly comparable, and the c
 
 > **Current assessment (2026-07):** The measurement literature faces a genuine identification tradeoff rather than a solved problem. Binary staggered switches (EDGAR, OAM, ICPRS, SOSS) buy exogeneity but discard intensity; continuous text indices and coverage proxies capture intensity but require IV, PSM, or an exogenous adoption shock to defend against reverse causality. Only [[shi-2025-can-internal-regulatory-technology-regtech-mitigate-bank-credit-risk-evidence-from-the-banking-se]] supplies a fully reproducible text-index recipe; the rest of the intensity family is thinner on construction detail, so the binary-dummy studies remain the corpus's most transparent measures even as the text-index studies capture the richer treatment.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/regtech-regulatory-technology]], [[concepts/edgar-system]], [[concepts/information-dissemination-technologies]]
-- Mechanisms: [[mechanisms/regulatory-oversight-enhancement]]
-- Synthesis: [[synthesis/china-regtech-ecosystem]], [[synthesis/edgar-literature-landscape]]
-- Methods / Measures: [[methods/cross-sectional-heterogeneity-and-channel-analysis]], [[methods/staggered-difference-in-differences]]
-- Major sources: [[shi-2025-can-internal-regulatory-technology-regtech-mitigate-bank-credit-risk-evidence-from-the-banking-se]], [[chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china]], [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]], [[xia-2026-does-regulation-technology-facilitate-regulatory-oversight]], [[charoenwong-2024-regtech-technology-driven-compliance-and-its-effects-on-profitability-operations-and-market-struc]]
+1. Shi, Z., Xia, Y., He, L., Sun, N., & Zheng, Q. (2025). Can internal regulatory technology (RegTech) mitigate bank credit risk? evidence from the banking sector in China. *Research in International Business and Finance*, *75*, 102780.
+2. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+3. Chan, K. C., Chen, L., Huang, J., & Li, Y. (2025). Does FinTech coverage improve the pricing efficiency of capital market? evidence from China. *Journal of Banking and Finance*, *172*, 107396.
+4. Xia, C., Yang, J., Jia, F., & Chan, K. C. (2026). Does regulation technology facilitate regulatory oversight? *International Review of Financial Analysis*, *117*, 105268. https://doi.org/10.1016/j.irfa.2026.105268
+5. Muganyi, T., Yan, L., Yin, Y., Sun, H., Gong, X., & Taghizadeh-Hesary, F. (2022). Fintech, regtech, and financial development: Evidence from China. *Financial Innovation*, *8*, 29. https://doi.org/10.1186/s40854-021-00313-6
+6. Charoenwong, B., Kowaleski, Z. T., Kwan, A., & Sutherland, A. G. (2024). RegTech: Technology-driven compliance and its effects on profitability, operations, and market structure. *Journal of Financial Economics*, *154*, 103792. https://doi.org/10.1016/j.jfineco.2024.103792
+7. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+8. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+9. Xia, C., Ye, Y., & Yu, H. (2025). RegTech and regulators' error detection activities: Evidence from China. *Finance Research Letters*, *78*, 107198.

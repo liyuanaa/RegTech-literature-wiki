@@ -44,10 +44,21 @@ The field has established RegTech's existence and mapped its mechanisms, but a f
 
 > **Current assessment (2026-07):** The RegTech literature has convincingly documented the technology's existence, its taxonomy, and the mechanisms through which it operates, but it has not yet delivered an integrated welfare analysis weighing capital-market and oversight benefits against compliance burden, concentration, and innovation costs — that synthesis is the field's current frontier.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/edgar-system]], [[concepts/oam-officially-appointed-mechanisms]], [[concepts/information-dissemination-technologies]], [[concepts/stock-price-crash-risk]]
-- Mechanisms: [[mechanisms/information-processing-cost-reduction]], [[mechanisms/information-asymmetry-reduction]], [[mechanisms/regulatory-oversight-enhancement]], [[mechanisms/disclosure-behavior-change]]
-- Debates: [[debates/real-effects-of-information-technology]], [[debates/regtech-costs-versus-benefits]], [[debates/intended-versus-unintended-consequences]]
-- Synthesis: [[synthesis/edgar-literature-landscape]], [[synthesis/china-regtech-ecosystem]], [[synthesis/regtech-and-capital-market-outcomes]], [[synthesis/regtech-and-firm-behavior]]
-- Major sources: [[charoenwong-2024-regtech-technology-driven-compliance-and-its-effects-on-profitability-operations-and-market-struc]], [[liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions]], [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]], [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]], [[dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence]]
+1. Charoenwong, B., Kowaleski, Z. T., Kwan, A., & Sutherland, A. G. (2024). RegTech: Technology-driven compliance and its effects on profitability, operations, and market structure. *Journal of Financial Economics*, *154*, 103792. https://doi.org/10.1016/j.jfineco.2024.103792
+2. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+3. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+4. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+5. Xia, C., Yang, J., Jia, F., & Chan, K. C. (2026). Does regulation technology facilitate regulatory oversight? *International Review of Financial Analysis*, *117*, 105268. https://doi.org/10.1016/j.irfa.2026.105268
+6. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+7. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+8. Trebbi, F., Zhang, M. B., & Simkovic, M. (2026). The cost of regulatory compliance in the United States. *Review of Financial Studies*. https://doi.org/10.1093/rfs/hhag046
+9. Ye, Y., Xia, C., Yang, J., & Chan, K. C. (2026). If you can catch me: How does regulatory technology affect stock price crash risk? *China Finance Review International*.
+10. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+11. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+12. Guo, F., Jensen, T. K., & Liu, T. (2023). Does EDGAR implementation affect disclosure? https://ssrn.com/abstract=4640519
+13. Onuk, C. B., Fodor, A., & Diavatopoulos, D. (2026). Does informing investors tip off competitors? evidence from the EDGAR log. *Review of Financial Economics*. https://doi.org/10.1002/rfe.70047
+14. Gu, M., Li, D., & Ni, X. (2022). Too much to learn? the (un)intended consequences of RegTech development on mergers and acquisitions. *Journal of Corporate Finance*, *76*, 102276.
+15. Xia, C., Ye, Y., & Yu, H. (2025). RegTech and regulators' error detection activities: Evidence from China. *Finance Research Letters*, *78*, 107198.

@@ -44,10 +44,17 @@ The mechanism is not monotonic, and the corpus is careful about its boundaries. 
 
 > **Current assessment (2026-07):** Processing-cost reduction is the most robustly supported mechanism in this collection — nearly every empirical paper invokes it, and its two clearest signatures (effects concentrating in high-cost firms; different cost components producing different distributional effects) hold consistently across EDGAR, OAM, and XBRL settings. The genuine open question is not whether processing costs fell but whether the crowd-out of private information ([[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]]; [[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]]) is large enough to offset the well-documented liquidity and cost-of-capital gains in specific settings.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/edgar-system]], [[concepts/oam-officially-appointed-mechanisms]], [[concepts/information-dissemination-technologies]], [[concepts/regtech-regulatory-technology]]
-- Mechanisms: [[mechanisms/information-asymmetry-reduction]], [[mechanisms/regulatory-oversight-enhancement]], [[mechanisms/disclosure-behavior-change]]
-- Debates: [[debates/real-effects-of-information-technology]], [[debates/regtech-costs-versus-benefits]]
-- Synthesis: [[synthesis/regtech-and-capital-market-outcomes]], [[synthesis/edgar-literature-landscape]], [[synthesis/regtech-and-firm-behavior]]
-- Major sources: [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]], [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]], [[dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence]], [[lai-regtech-adoption-and-the-cost-of-capital]], [[gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production]], [[chen-2020-iq-from-ip-simplifying-search-in-portfolio-choice]], [[chi-information-dissemination-technologies-and-syndicate-participant-loan-share-evidence-from-edgar]], [[xia-2026-does-regulation-technology-facilitate-regulatory-oversight]]
+1. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+2. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+3. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+4. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+5. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+6. Chen, H., Cohen, L., Gurun, U., Lou, D., & Malloy, C. (2020). IQ from IP: Simplifying search in portfolio choice. *Journal of Financial Economics*, *138*(1), 118–137.
+7. Chi, S., Jin, H., Cui, S., Owens, E., & Ton, K. (2026). Information dissemination technologies and syndicate participant loan share: Evidence from EDGAR.
+8. Xia, C., Yang, J., Jia, F., & Chan, K. C. (2026). Does regulation technology facilitate regulatory oversight? *International Review of Financial Analysis*, *117*, 105268. https://doi.org/10.1016/j.irfa.2026.105268
+9. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+10. Li, D., Ni, X., & Yin, D. (2022). Is cash still king after going digital? mandatory disclosure dissemination and responsive corporate savings.
+11. Gu, M., Li, D., & Ni, X. (2022). Too much to learn? the (un)intended consequences of RegTech development on mergers and acquisitions. *Journal of Corporate Finance*, *76*, 102276.

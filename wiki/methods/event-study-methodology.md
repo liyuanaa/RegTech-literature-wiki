@@ -50,16 +50,15 @@ Some designs sit between the two poles. [[sran-2024-the-capital-market-effects-o
 
 The market-model CAR study identifies the market's revaluation at a discrete event, but its validity narrows quickly: it assumes the estimation-window parameters carry into the event window, it is confounded when other events cluster in the same window, and it grows noisy as the window lengthens, so long-horizon CARs (including post-filing drift) must be read with more caution than tight three-day announcement windows ([[liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions]]; [[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]]; [[guo-2023-does-edgar-implementation-affect-disclosure]]). The estimation-window choices are themselves consequential: Liao's (−200, −20) and Gu's (−250, −21) windows both leave a gap of roughly 20 trading days before the event so that pre-announcement leakage does not contaminate the normal-return parameters, and Gu's requirement of at least 30 valid return days guards against poorly estimated betas for thinly traded stocks — design details that materially affect the abnormal-return benchmark. Guo's decision to use market-adjusted returns with *no* separate estimation window trades this precision for simplicity, which is defensible for a filing-date test but leaves the abnormal-return benchmark cruder. The ERC design inherits these limits and adds its own: it requires a clean measure of the earnings surprise, and the interaction estimate is only as good as the SUE proxy ([[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]]). The dynamic-DiD plot, by contrast, answers a design question — are pre-trends flat, and how does the effect evolve — and must never be read as pricing: its coefficients are treatment effects, not abnormal returns, and their credibility rests on the parallel-trends logic of the underlying staggered design, not on any market-efficiency assumption. Choosing between the variants is therefore a choice of question: a CAR study prices an event, a dynamic plot validates and describes a policy effect, and confusing the two — reading a policy leads-and-lags coefficient as a revaluation, or a filing CAR as a parallel-trends test — produces claims neither design can support.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-**Concepts:** [[concepts/edgar-system]] · [[concepts/information-dissemination-technologies]]
-
-**Mechanisms:** [[mechanisms/information-asymmetry-reduction]] · [[mechanisms/disclosure-behavior-change]]
-
-**Debates:** [[debates/real-effects-of-information-technology]]
-
-**Methods / Measures:** [[methods/staggered-difference-in-differences]] · [[methods/cross-sectional-heterogeneity-and-channel-analysis]] · [[measures/cost-of-capital-measures]] · [[measures/market-liquidity-measures]] · [[measures/information-production-measures]]
-
-**Synthesis:** [[synthesis/regtech-and-capital-market-outcomes]] · [[synthesis/regtech-and-firm-behavior]]
-
-**Major sources:** [[liao-2025-the-regtech-edge-digitalized-sasac-oversight-and-mergers-amp-acquisitions]] · [[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]] · [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]] · [[guo-2023-does-edgar-implementation-affect-disclosure]]
+1. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+2. Gu, M., Li, D., & Ni, X. (2022). Too much to learn? the (un)intended consequences of RegTech development on mergers and acquisitions. *Journal of Corporate Finance*, *76*, 102276.
+3. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+4. Guo, F., Jensen, T. K., & Liu, T. (2023). Does EDGAR implementation affect disclosure? https://ssrn.com/abstract=4640519
+5. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+6. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+7. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+8. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+9. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.

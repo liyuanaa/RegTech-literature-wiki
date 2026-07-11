@@ -54,16 +54,19 @@ so that $\beta_1$ isolates the pure centralization effect in non-bundling countr
 
 A staggered-DiD estimate identifies the average treatment effect on the treated for *the specific rollout studied* — the effect of EDGAR as implemented, or of a particular OAM or Chinese supervision system — not the marginal effect of a differently designed information technology. Goldstein is explicit that findings from EDGAR "may not be generalizable to other types of information technology," and the same caution applies to inferring US results from Chinese or European settings, whose institutions, enforcement, and investor bases differ sharply ([[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]]; [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]]). The design also cannot, on its own, separate bundled reforms without an explicit decomposition, and a binary-timing indicator cannot capture treatment *intensity* — how heavily a firm is actually affected — which is why some studies move to continuous-treatment DiD, interacting a continuous exposure measure (such as union intensity) with the post indicator ([[aobdia-edgar-implementation-unionization-and-strategic-disclosure]]). Finally, the credibility of any estimate degrades when the identifying assumptions are only asserted: pooled-indicator regressions that do not defend against negative weighting, that lack a parallel-trends plot, or that leave contemporaneous reforms uncontrolled deliver associations rather than clean causal effects ([[guo-2023-does-edgar-implementation-affect-disclosure]]; [[bruggemann-2018-the-twilight-zone-otc-regulatory-regimes-and-market-quality]]). The design is powerful precisely because its assumptions are testable — its value lies in whether a given study actually runs those tests.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-**Concepts:** [[concepts/edgar-system]] · [[concepts/oam-officially-appointed-mechanisms]] · [[concepts/information-dissemination-technologies]]
-
-**Mechanisms:** [[mechanisms/regulatory-oversight-enhancement]]
-
-**Debates:** [[debates/real-effects-of-information-technology]] · [[debates/intended-versus-unintended-consequences]]
-
-**Methods / Measures:** [[methods/event-study-methodology]] · [[methods/cross-sectional-heterogeneity-and-channel-analysis]] · [[measures/regtech-intensity-and-adoption-measures]] · [[measures/stock-price-crash-risk-measures]]
-
-**Synthesis:** [[synthesis/edgar-literature-landscape]] · [[synthesis/china-regtech-ecosystem]]
-
-**Major sources:** [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]] · [[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]] · [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]] · [[gu-2022-too-much-to-learn-the-un-intended-consequences-of-regtech-development-on-mergers-and-acquisitions]]
+1. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+2. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+3. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+4. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+5. Gu, M., Li, D., & Ni, X. (2022). Too much to learn? the (un)intended consequences of RegTech development on mergers and acquisitions. *Journal of Corporate Finance*, *76*, 102276.
+6. Chi, S., Jin, H., Cui, S., Owens, E., & Ton, K. (2026). Information dissemination technologies and syndicate participant loan share: Evidence from EDGAR.
+7. Aobdia, D., Cheng, L., Tan, Q., & Wu, X. (2024). EDGAR implementation, unionization, and strategic disclosure.
+8. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+9. Sun, Y., & Yuan, W. (2026). Can strengthening accounting supervision reduce the stock price crash risk? evidence from the ministry of finance's pilot program. *China Journal of Accounting Research*, 100484. https://doi.org/10.1016/j.cjar.2026.100484
+10. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+11. Guo, F., Jensen, T. K., & Liu, T. (2023). Does EDGAR implementation affect disclosure? https://ssrn.com/abstract=4640519
+12. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+13. Brüggemann, U., Kaul, A., Leuz, C., & Werner, I. M. (2018). The twilight zone: OTC regulatory regimes and market quality. *Review of Financial Studies*, *31*(3), 898–942.

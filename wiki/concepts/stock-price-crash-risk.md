@@ -48,10 +48,14 @@ The cross-sectional pattern is consistent across settings and sharpens the mecha
 
 The corpus leaves several questions open. What is the net crash-risk effect of a technology that is simultaneously recipient-facing and regulator-facing, combining EDGAR-style dissemination with ICPR-style detection? How durable are the documented reductions once firms adapt their concealment strategies — a concern reinforced by the persistence of strategic non-answers and their link to crash risk even in low-cost disclosure environments ([[huang-2022-no-news-is-bad-news-strategic-disclosure-on-online-interactive-platforms]])? How far do the China-based regulator-facing results generalize beyond a state-heavy institutional setting? And how will AI-based disclosure analysis, embedded in both firm reporting and regulator detection, reshape the balance between hoarding ability and detection capacity that ultimately signs the crash-risk effect?
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/regtech-regulatory-technology]], [[concepts/information-dissemination-technologies]], [[concepts/edgar-system]], [[concepts/oam-officially-appointed-mechanisms]]
-- Mechanisms: [[mechanisms/disclosure-behavior-change]], [[mechanisms/information-asymmetry-reduction]], [[mechanisms/regulatory-oversight-enhancement]], [[mechanisms/information-processing-cost-reduction]]
-- Debates: [[debates/intended-versus-unintended-consequences]], [[debates/real-effects-of-information-technology]]
-- Synthesis: [[synthesis/regtech-and-capital-market-outcomes]], [[synthesis/china-regtech-ecosystem]], [[synthesis/regtech-and-firm-behavior]]
-- Major sources: [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]], [[dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence]], [[ye-if-you-can-catch-me-how-does-regulatory-technology-affect-stock-price-crash-risk]], [[sunyuan-2026-can-strengthening-accounting-supervision-reduce-the-stock-price-crash-risk-evidence-from-the-minist]], [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]]
+1. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+2. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+3. Ye, Y., Xia, C., Yang, J., & Chan, K. C. (2026). If you can catch me: How does regulatory technology affect stock price crash risk? *China Finance Review International*.
+4. Sun, Y., & Yuan, W. (2026). Can strengthening accounting supervision reduce the stock price crash risk? evidence from the ministry of finance's pilot program. *China Journal of Accounting Research*, 100484. https://doi.org/10.1016/j.cjar.2026.100484
+5. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+6. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+7. Xia, C., Yang, J., Jia, F., & Chan, K. C. (2026). Does regulation technology facilitate regulatory oversight? *International Review of Financial Analysis*, *117*, 105268. https://doi.org/10.1016/j.irfa.2026.105268
+8. 71673318), Philoso, M. P. O. N. F. O., & No., S. S. O. C. (. (2021). 71673318) and the major program of national fund of philosophy and social science of China (project no.. https://ssrn.com/abstract=4167782

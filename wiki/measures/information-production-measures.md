@@ -60,16 +60,11 @@ Three comparability problems recur. First, the logit-versus-raw-$R^2$ synchronic
 
 > **Current assessment (2026-07):** "Information production up" is under-specified without stating *which* efficiency. Averaged price-efficiency measures (synchronicity, delay, pricing error) can rise while decision-relevant, revelatory private information falls ([[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]]). Reading any information-production result therefore requires knowing whether the metric tracks forecasting or revelatory efficiency — a distinction the analyst and synchronicity batteries do not themselves make, and which is central to [[debates/real-effects-of-information-technology]].
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-**Concepts:** [[concepts/information-dissemination-technologies]], [[concepts/edgar-system]]
-
-**Mechanisms:** [[mechanisms/information-asymmetry-reduction]], [[mechanisms/information-processing-cost-reduction]]
-
-**Debates:** [[debates/real-effects-of-information-technology]]
-
-**Synthesis:** [[synthesis/regtech-and-capital-market-outcomes]]
-
-**Measures:** [[measures/stock-price-crash-risk-measures]], [[measures/cost-of-capital-measures]], [[measures/market-liquidity-measures]]
-
-**Major sources:** [[gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production]], [[chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china]], [[huang-2022-no-news-is-bad-news-strategic-disclosure-on-online-interactive-platforms]], [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]], [[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]]
+1. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+2. Chan, K. C., Chen, L., Huang, J., & Li, Y. (2025). Does FinTech coverage improve the pricing efficiency of capital market? evidence from China. *Journal of Banking and Finance*, *172*, 107396.
+3. 71673318), Philoso, M. P. O. N. F. O., & No., S. S. O. C. (. (2021). 71673318) and the major program of national fund of philosophy and social science of China (project no.. https://ssrn.com/abstract=4167782
+4. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+5. Li, D., Ni, X., & Yin, D. (2022). Is cash still king after going digital? mandatory disclosure dissemination and responsive corporate savings.

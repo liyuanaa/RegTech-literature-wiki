@@ -54,10 +54,11 @@ OAMs also introduced design variation — searchability, peer navigation, databa
 
 Several gaps remain. The real effects of OAMs on corporate investment and innovation — analogs to what has been documented for EDGAR — have not yet been established, so it is unknown whether the liquidity and crash-risk gains translate into changes in firm behavior ([[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]]). Existing studies cover roughly five-year post-implementation windows, leaving long-run effects unmeasured, and the interaction of OAMs with the EU's XBRL structured-reporting mandates is unexplored. Finally, the EU's planned European Electronic Access Point (EEAP), which would federate national OAMs into a single pan-European access layer, represents a prospective third-generation extension whose incremental effect over national OAMs is an open empirical question.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[edgar-system]], [[information-dissemination-technologies]], [[regtech-regulatory-technology]], [[stock-price-crash-risk]]
-- Mechanisms: [[information-processing-cost-reduction]], [[information-asymmetry-reduction]], [[regulatory-oversight-enhancement]]
-- Debates: [[real-effects-of-information-technology]], [[regtech-costs-versus-benefits]]
-- Synthesis: [[edgar-literature-landscape]], [[china-regtech-ecosystem]], [[regtech-and-capital-market-outcomes]]
-- Major sources: [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]], [[dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence]], [[bruggemann-2018-the-twilight-zone-otc-regulatory-regimes-and-market-quality]]
+1. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+2. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+3. Brüggemann, U., Kaul, A., Leuz, C., & Werner, I. M. (2018). The twilight zone: OTC regulatory regimes and market quality. *Review of Financial Studies*, *31*(3), 898–942.
+4. Liao et al. (2025). The RegTech edge: Digitalized SASAC oversight and mergers & acquisitions.
+5. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496

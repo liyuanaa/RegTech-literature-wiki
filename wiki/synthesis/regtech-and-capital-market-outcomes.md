@@ -48,14 +48,17 @@ Cutting across every outcome is one cross-sectional regularity: *the capital-mar
 
 Three tensions remain unresolved. First, the *crash-risk sign conflict* between the OAM/ICPR evidence and the EDGAR evidence awaits a unifying account of which institutional features push oversight over market pressure. Second, the *revelatory-efficiency tradeoff* flagged by [[li-is-cash-still-king-after-going-digital-mandatory-disclosure-dissemination-and-responsive-corporate]] implies that gains in forecasting efficiency and liquidity may be partly offset by a loss in the information prices reveal to managers — a loss whose capital-market consequences (as opposed to its documented real-side consequences) are not yet fully mapped. Third, the *modern-age relevance* question: most identification comes from EDGAR (1993–1996) and OAMs (2000s–2010s), and whether the same liquidity and cost-of-capital gains would materialize in an already information-saturated environment is partly answered by [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]] (who find effects even in a modern information age) but remains open for the next generation of centralized systems.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-**Concepts:** [[concepts/stock-price-crash-risk]] · [[concepts/edgar-system]] · [[concepts/oam-officially-appointed-mechanisms]] · [[concepts/information-dissemination-technologies]] · [[concepts/regtech-regulatory-technology]]
-
-**Mechanisms:** [[mechanisms/information-processing-cost-reduction]] · [[mechanisms/information-asymmetry-reduction]] · [[mechanisms/regulatory-oversight-enhancement]]
-
-**Debates:** [[debates/real-effects-of-information-technology]] · [[debates/intended-versus-unintended-consequences]] · [[debates/regtech-costs-versus-benefits]]
-
-**Synthesis:** [[synthesis/regtech-and-firm-behavior]] · [[synthesis/edgar-literature-landscape]] · [[synthesis/china-regtech-ecosystem]]
-
-**Major sources:** [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]] · [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]] · [[lai-regtech-adoption-and-the-cost-of-capital]] · [[gaohuang-2020-informing-the-market-the-effect-of-modern-information-technologies-on-information-production]] · [[dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence]] · [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]] · [[chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china]] · [[chi-information-dissemination-technologies-and-syndicate-participant-loan-share-evidence-from-edgar]] · [[chen-2020-iq-from-ip-simplifying-search-in-portfolio-choice]]
+1. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+2. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+3. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+4. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+5. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+6. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+7. Chan, K. C., Chen, L., Huang, J., & Li, Y. (2025). Does FinTech coverage improve the pricing efficiency of capital market? evidence from China. *Journal of Banking and Finance*, *172*, 107396.
+8. Chi, S., Jin, H., Cui, S., Owens, E., & Ton, K. (2026). Information dissemination technologies and syndicate participant loan share: Evidence from EDGAR.
+9. Chen, H., Cohen, L., Gurun, U., Lou, D., & Malloy, C. (2020). IQ from IP: Simplifying search in portfolio choice. *Journal of Financial Economics*, *138*(1), 118–137.
+10. Li, D., Ni, X., & Yin, D. (2022). Is cash still king after going digital? mandatory disclosure dissemination and responsive corporate savings.
+11. Ye, Y., Xia, C., Yang, J., & Chan, K. C. (2026). If you can catch me: How does regulatory technology affect stock price crash risk? *China Finance Review International*.

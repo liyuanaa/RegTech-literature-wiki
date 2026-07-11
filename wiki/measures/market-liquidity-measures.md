@@ -48,14 +48,13 @@ The measures earn their place in the corpus by mediating downstream outcomes, an
 
 The three families are not directly comparable, and even within a family measurement choices drive the headline number. The Amihud ratio is sensitive to its scaling constant ($10^6$ is conventional but arbitrary) and to whether it is log-transformed, so Lai's −5.2% on logAmihud and Ni's −0.455 on a differently scaled ILLIQ describe the same qualitative effect at incommensurable magnitudes ([[lai-regtech-adoption-and-the-cost-of-capital]]; [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]]). Spreads differ by whether they are quoted or effective and by estimation source — TAQ intraday spreads (Lai) versus Corwin–Schultz high-low estimators or simple daily spreads (Goldstein) versus bid-over-midpoint ratios (Chan, Trinh) — with the low-frequency estimators known to be noisier proxies for the true effective spread ([[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]]; [[chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china]]). PCA liquidity factors have no natural units at all and combine different ingredients across studies — spread plus zero-return days ([[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]]) versus zero-return days plus turnover ([[bruggemann-2018-the-twilight-zone-otc-regulatory-regimes-and-market-quality]]) — so their coefficients are interpretable only relative to their own within-sample distribution. Overlaying all of this is the data-availability contrast that determines proxy choice in the first place: US studies with TAQ access reach for high-frequency effective and quoted spreads, whereas cross-country, OTC, and China studies with only Datastream, CSMAR, or CRSP daily data fall back on Amihud ratios and low-frequency composites. *The practical rule for reading this literature is to compare signs and standard-deviation-scaled effects rather than raw coefficients, and to note that the direction of a "negative" result depends entirely on whether the underlying variable is an illiquidity measure or a liquidity factor.*
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-**Concepts:** [[concepts/edgar-system]]; [[concepts/information-dissemination-technologies]]
-
-**Mechanisms:** [[mechanisms/information-asymmetry-reduction]]; [[mechanisms/information-processing-cost-reduction]]
-
-**Measures (siblings):** [[measures/cost-of-capital-measures]]; [[measures/information-production-measures]]
-
-**Synthesis:** [[synthesis/regtech-and-capital-market-outcomes]]
-
-**Major sources:** [[lai-regtech-adoption-and-the-cost-of-capital]]; [[sran-2024-the-capital-market-effects-of-centralizing-regulated-financial-information]]; [[goldstein-2023-the-real-effects-of-modern-information-technologies-evidence-from-the-edgar-implementation]]; [[chan-2025-does-fintech-coverage-improve-the-pricing-efficiency-of-capital-market-evidence-from-china]]; [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]]; [[bruggemann-2018-the-twilight-zone-otc-regulatory-regimes-and-market-quality]]; [[trinh-2025-the-effect-of-modern-information-technology-on-corporate-payout-policy-evidence-from-edgar-implemen]]
+1. Lai, S., Lin, C., & Ma, X. (2022). RegTech adoption and the cost of capital. *Management Science*. https://ssrn.com/abstract=3683046
+2. Chan, K. C., Chen, L., Huang, J., & Li, Y. (2025). Does FinTech coverage improve the pricing efficiency of capital market? evidence from China. *Journal of Banking and Finance*, *172*, 107396.
+3. Sran, G., Tuijn, M., & Vollon, L. (2024). The capital market effects of centralizing regulated financial information. *Journal of Accounting Research*, *62*(4). https://doi.org/10.1111/1475-679X.12544
+4. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496
+5. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+6. Brüggemann, U., Kaul, A., Leuz, C., & Werner, I. M. (2018). The twilight zone: OTC regulatory regimes and market quality. *Review of Financial Studies*, *31*(3), 898–942.
+7. Trinh, T. (2025). The effect of modern information technology on corporate payout policy: Evidence from EDGAR implementation. *Journal of Economic Studies*, *52*(5), 872–893.

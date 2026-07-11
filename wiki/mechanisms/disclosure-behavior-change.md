@@ -44,10 +44,16 @@ If firms endogenously change disclosure behavior, the "pure exogenous shock to r
 
 > **Current assessment (2026-07):** The evidence that disclosure content is not fixed around dissemination shocks is now strong and multi-setting — MD&A convergence and tone shifts, innovation-disclosure cutbacks, union-facing forecast withdrawal, persistent non-answers at near-zero cost, and timelier bad-news release under regulator-facing detection. The open question is quantitative decomposition: what share of any given "real effect" is recipient-side versus sender-side. Until studies routinely measure the disclosure response alongside the outcome, dissemination estimates should be read as upper bounds that fold in an unmodeled behavioral component.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-- Concepts: [[concepts/edgar-system]], [[concepts/stock-price-crash-risk]], [[concepts/regtech-regulatory-technology]], [[concepts/information-dissemination-technologies]], [[concepts/oam-officially-appointed-mechanisms]]
-- Mechanisms: [[mechanisms/information-asymmetry-reduction]], [[mechanisms/regulatory-oversight-enhancement]], [[mechanisms/information-processing-cost-reduction]]
-- Debates: [[debates/intended-versus-unintended-consequences]], [[debates/real-effects-of-information-technology]]
-- Synthesis: [[synthesis/regtech-and-firm-behavior]], [[synthesis/edgar-literature-landscape]], [[synthesis/china-regtech-ecosystem]]
-- Major sources: [[guo-2023-does-edgar-implementation-affect-disclosure]], [[huang-2022-no-news-is-bad-news-strategic-disclosure-on-online-interactive-platforms]], [[dambra-2024-unintended-real-effects-of-edgar-evidence-from-corporate-innovation]], [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]], [[ye-if-you-can-catch-me-how-does-regulatory-technology-affect-stock-price-crash-risk]]
+1. Guo, F., Jensen, T. K., & Liu, T. (2023). Does EDGAR implementation affect disclosure? https://ssrn.com/abstract=4640519
+2. 71673318), Philoso, M. P. O. N. F. O., & No., S. S. O. C. (. (2021). 71673318) and the major program of national fund of philosophy and social science of China (project no.. https://ssrn.com/abstract=4167782
+3. Dambra, M., Mihov, A., & Sanz, L. (2024). Unintended real effects of EDGAR: Evidence from corporate innovation. *The Accounting Review*, *99*(6), 75–99.
+4. Aobdia, D., Cheng, L., Tan, Q., & Wu, X. (2024). EDGAR implementation, unionization, and strategic disclosure.
+5. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+6. Ye, Y., Xia, C., Yang, J., & Chan, K. C. (2026). If you can catch me: How does regulatory technology affect stock price crash risk? *China Finance Review International*.
+7. Sun, Y., & Yuan, W. (2026). Can strengthening accounting supervision reduce the stock price crash risk? evidence from the ministry of finance's pilot program. *China Journal of Accounting Research*, 100484. https://doi.org/10.1016/j.cjar.2026.100484
+8. Xia, C., Yang, J., Jia, F., & Chan, K. C. (2026). Does regulation technology facilitate regulatory oversight? *International Review of Financial Analysis*, *117*, 105268. https://doi.org/10.1016/j.irfa.2026.105268
+9. Gao, M., & Huang, J. (2020). Informing the market: The effect of modern information technologies on information production. *Review of Financial Studies*, *33*(4), 1367–1411.
+10. Goldstein, I., Yang, S., & Zuo, L. (2023). The real effects of modern information technologies: Evidence from the EDGAR implementation. *Journal of Accounting Research*, *61*(5). https://doi.org/10.1111/1475-679X.12496

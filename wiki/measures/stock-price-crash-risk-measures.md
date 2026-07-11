@@ -52,16 +52,12 @@ Even where the algebra is identical, three construction choices leave residual n
 
 > **Cross-paper pattern:** The residual-model variants — daily versus weekly windows, and the inclusion or exclusion of industry, foreign-market, and exchange-rate terms — mean that reported coefficients standardized "as a fraction of one standard deviation" are internally interpretable but not directly comparable in raw units across [[ye-if-you-can-catch-me-how-does-regulatory-technology-affect-stock-price-crash-risk]], [[dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence]], [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]], and [[huang-2022-no-news-is-bad-news-strategic-disclosure-on-online-interactive-platforms]]. Reporting effects as a share of the sample standard deviation is the field's informal fix for this, and it is why nearly every paper quotes the "% of one SD" figure alongside the raw coefficient.
 
-## Cross-links
+## References
+<!-- apa-references -->
 
-**Concepts:** [[concepts/stock-price-crash-risk]], [[concepts/information-dissemination-technologies]], [[concepts/oam-officially-appointed-mechanisms]]
-
-**Mechanisms:** [[mechanisms/disclosure-behavior-change]], [[mechanisms/information-asymmetry-reduction]]
-
-**Debates:** [[debates/intended-versus-unintended-consequences]], [[debates/real-effects-of-information-technology]]
-
-**Synthesis:** [[synthesis/regtech-and-capital-market-outcomes]]
-
-**Measures:** [[measures/information-production-measures]]
-
-**Major sources:** [[ye-if-you-can-catch-me-how-does-regulatory-technology-affect-stock-price-crash-risk]], [[dong-2024-information-centralization-and-stock-price-crash-risk-cross-country-evidence]], [[ni-2021-does-modern-information-technology-attenuate-managerial-information-hoarding-evidence-from-the-edga]], [[huang-2022-no-news-is-bad-news-strategic-disclosure-on-online-interactive-platforms]], [[sunyuan-2026-can-strengthening-accounting-supervision-reduce-the-stock-price-crash-risk-evidence-from-the-minist]], [[bruggemann-2018-the-twilight-zone-otc-regulatory-regimes-and-market-quality]]
+1. Ye, Y., Xia, C., Yang, J., & Chan, K. C. (2026). If you can catch me: How does regulatory technology affect stock price crash risk? *China Finance Review International*.
+2. Dong, W., Gao, X., Li, D., & Yang, S. (2024). Information centralization and stock price crash risk: Cross-country evidence. *International Review of Financial Analysis*, *96*, 103585. https://doi.org/10.1016/j.irfa.2024.103585
+3. Ni, X., Wang, Y., & Yin, D. (2021). Does modern information technology attenuate managerial information hoarding? evidence from the EDGAR implementation. *Journal of Corporate Finance*, *71*, 102100.
+4. 71673318), Philoso, M. P. O. N. F. O., & No., S. S. O. C. (. (2021). 71673318) and the major program of national fund of philosophy and social science of China (project no.. https://ssrn.com/abstract=4167782
+5. Sun, Y., & Yuan, W. (2026). Can strengthening accounting supervision reduce the stock price crash risk? evidence from the ministry of finance's pilot program. *China Journal of Accounting Research*, 100484. https://doi.org/10.1016/j.cjar.2026.100484
+6. Brüggemann, U., Kaul, A., Leuz, C., & Werner, I. M. (2018). The twilight zone: OTC regulatory regimes and market quality. *Review of Financial Studies*, *31*(3), 898–942.
