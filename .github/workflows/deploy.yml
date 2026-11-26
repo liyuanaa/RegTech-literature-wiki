@@ -73,8 +73,8 @@ jobs:
           # configure-pages resolves the correct base path for this repo:
           # "/<repo>" for a project site, "" for a <user>.github.io user site.
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          # No backend on GitHub Pages → hide Chat, redirect "/" to Browse.
-          NEXT_PUBLIC_ENABLE_CHAT: "false"
+          # Backend URL from GitHub Secrets (Render service endpoint)
+          NEXT_PUBLIC_API_URL: ${{ secrets.BACKEND_URL }}
           # Point the wiki-fs reader at the repo's wiki/ (web/ cwd → ../wiki).
           WIKI_DIR: ../wiki
           # Branding (edit these to taste).
