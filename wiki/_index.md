@@ -26,11 +26,12 @@ The canonical knowledge layer. LLM-maintained.
 
 ## Status
 
-- **Papers ingested:** 34 (RegTech / information-dissemination literature)
-- **Last build:** 2026-07-07 (`/wiki-build`, 2 rounds)
+- **Papers ingested:** 37 (RegTech / information-dissemination literature)
+- **Source pages:** 37 (complete — all papers have source pages in `sources/`)
+- **Last build:** 2026-11-27 (`/wiki-build 1`, source page creation)
 - **Synthesis pages:** 24 — 5 concepts, 4 mechanisms, 3 debates, 4 synthesis, 3 methods, 5 measures
 - **Frontier axis:** CEDS (Centralized Electronic Disclosure Systems) — EDGAR (US) → OAMs (EU) → China (SOSS/ICPRS/SASAC)
-- **Last lint:** 2026-07-07 — links clean, frontmatter valid, no new orphans
+- **Last lint:** 2026-11-27 — frontmatter valid, search index rebuilt (62 pages)
 
 ### Entry points by type
 - Concepts → [[concepts/_index]] · Mechanisms → [[mechanisms/_index]] · Debates → [[debates/_index]]

@@ -34,3 +34,16 @@ Append-only log of all wiki operations.
 - Frontier axis: CEDS (Centralized Electronic Disclosure Systems) — EDGAR (US) / OAMs (EU) / China (SOSS·ICPRS·SASAC); applied to 5 R1 pages, none in R2
 - Unresolved (capped after revise): none
 - Lint: check_links clean (0 broken links in the 24 pages), validate_frontmatter passed, check_orphans clean (only pre-existing log.md + synthesis/overview.md stub)
+
+## [2026-11-27] wiki-build | 1 round, source page creation
+- Workspace: agent_tasks/wikipedia-rewrite_202611270004/
+- Purpose: Create missing source pages to enable Browse functionality
+- New papers converted: 0 (all 37 already converted to raw_markdown/papers/)
+- Source pages added: 36 (bringing total to 37)
+  - Processed in 5 batches of 8+8+8+8+4 papers
+  - All papers now have bibliographic source pages in wiki/sources/
+- Synthesis pages: none updated (1-round build, source-page focus)
+- Search index rebuilt: web/public/wiki-index.json (62 pages: 26 synthesis + 36 sources + 1 existing source)
+- Lint: py_compile PASS, validate_frontmatter PASS, check_orphans: 5 source orphans (not linked from synthesis pages yet)
+- Architecture: Restored full 3-layer structure (raw_pdfs → raw_markdown → wiki/sources → synthesis)
+
